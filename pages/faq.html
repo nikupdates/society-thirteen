@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="description" content="Frequently asked questions about Society Thirteen tattoo studio, Nottingham. Booking, pricing, first tattoos, cover-ups, aftercare and more."/>
+<title>FAQ — Society Thirteen Tattoo, Nottingham</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/style.css"/>
+<style>
+.faq-wrap {
+  max-width: 1240px; margin: 0 auto;
+  display: grid; grid-template-columns: 260px 1fr;
+  gap: 80px; align-items: start;
+}
+/* Sidebar nav */
+.faq-nav { position: sticky; top: 100px; }
+.faq-nav-title {
+  font-family: var(--sans); font-size: 9px; font-weight: 700;
+  letter-spacing: .22em; text-transform: uppercase; color: var(--gold);
+  margin-bottom: 16px;
+}
+.faq-nav ul { list-style: none; display: flex; flex-direction: column; gap: 4px; }
+.faq-nav a {
+  font-family: var(--sans); font-size: 11px; font-weight: 500;
+  letter-spacing: .1em; color: var(--mid);
+  display: block; padding: 8px 0;
+  border-bottom: 1px solid var(--rule);
+  transition: color .2s;
+}
+.faq-nav a:hover { color: var(--white); }
+
+/* FAQ Sections */
+.faq-section { margin-bottom: 64px; }
+.faq-section-title {
+  font-family: var(--sans); font-size: 9px; font-weight: 700;
+  letter-spacing: .25em; text-transform: uppercase; color: var(--gold);
+  margin-bottom: 24px; padding-bottom: 16px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--rule); overflow: hidden;
+}
+.faq-q {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 22px 0; cursor: pointer; gap: 20px;
+  background: none; border: none; width: 100%; text-align: left;
+}
+.fq-text {
+  font-family: var(--serif); font-size: 18px; font-weight: 300;
+  color: var(--white); line-height: 1.3;
+}
+.fq-icon {
+  font-family: var(--sans); font-size: 20px; font-weight: 300;
+  color: var(--gold); flex-shrink: 0; transition: transform .3s;
+  width: 20px; text-align: center;
+}
+.faq-item.open .fq-icon { transform: rotate(45deg); }
+.faq-a {
+  max-height: 0; overflow: hidden;
+  transition: max-height .4s ease, padding .4s;
+}
+.faq-item.open .faq-a { max-height: 400px; }
+.faq-a-inner {
+  padding: 0 0 24px;
+  font-size: 15px; color: var(--mid); line-height: 1.85;
+}
+.faq-a-inner strong { color: var(--white); font-weight: 400; }
+.faq-a-inner a { color: var(--gold); }
+
+@media (max-width: 900px) {
+  .faq-wrap { grid-template-columns: 1fr; }
+  .faq-nav { display: none; }
+}
+</style>
+</head>
+<body>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../index.html">Home</a>
+  <a href="artists.html">Artists</a>
+  <a href="services.html">Services</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="reviews.html">Reviews</a>
+  <a href="aftercare.html">Aftercare</a>
+  <a href="contact.html" class="mm-book">Book Appointment</a>
+</div>
+
+<nav id="nav">
+  <a href="../index.html" class="nav-logo">Society <span>XIII</span></a>
+  <ul class="nav-center">
+    <li><a href="artists.html">Artists</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="aftercare.html">Aftercare</a></li>
+  </ul>
+  <a href="contact.html" class="nav-book btn">Book Appointment</a>
+  <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div>
+      <span class="eyebrow">Common Questions</span>
+      <h1 class="page-hero-title">FAQ</h1>
+    </div>
+    <div class="page-hero-desc">
+      Everything you need to know before booking — from pricing and deposits to first tattoos, cover-ups, and what happens on the day. Can't find your answer? Just ask us.
+    </div>
+  </div>
+</div>
+
+<div class="rule"></div>
+
+<section class="section">
+  <div class="faq-wrap">
+
+    <div class="faq-nav reveal">
+      <div class="faq-nav-title">Jump To</div>
+      <ul>
+        <li><a href="#booking">Booking & Process</a></li>
+        <li><a href="#pricing">Pricing & Deposits</a></li>
+        <li><a href="#first-tattoo">First Tattoos</a></li>
+        <li><a href="#design">Design & Artists</a></li>
+        <li><a href="#coverup">Cover-Ups</a></li>
+        <li><a href="#studio">Studio & Location</a></li>
+        <li><a href="#aftercare-faq">Aftercare</a></li>
+      </ul>
+    </div>
+
+    <div class="faq-main reveal">
+
+      <!-- BOOKING -->
+      <div class="faq-section" id="booking">
+        <div class="faq-section-title">Booking & Process</div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="faqT(this)">
+            <span class="fq-text">How do I book an appointment?</span>
+            <span class="fq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Fill in our <a href="contact.html">enquiry form</a> with your idea, preferred artist (if any), and reference images. Casey will reply within 24 hours to discuss your idea and arrange the next steps. A deposit then confirms your booking date.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="faqT(this)">
+            <span class="fq-text">Do you take walk-ins?</span>
+            <span class="fq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><strong>No — Society Thirteen is appointment only.</strong> This means every client gets our full preparation and attention. There are no last-minute wait times, no rushed sessions, and no compromises on design quality. We know this is mentioned in a few reviews and we make no apology for it.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="faqT(this)">
+            <span class="fq-text">How long is the waiting list?</span>
+            <span class="fq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">This varies depending on the artist and the time of year. The best way to find out is to enquire directly — we'll always tell you the honest current wait time. If you're flexible on artist or timing, we can often find something sooner.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="faqT(this)">
+            <span class="fq-text">Can I bring someone with me?</span>
+            <span class="fq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Yes — one support person is welcome, especially if it's your first tattoo. As mentioned in several reviews, Rowan in particular is known for allowing friends to sit in during sessions. Just let us know when you enquire.</div></div>
+        </div>
+      </div>
+
+      <!-- PRICING -->
+      <div class="faq-section" id="pricing">
+        <div class="faq-section-title">Pricing & Deposits</div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="faqT(this)">
+            <span class="fq-text">How much does a tattoo cost?</span>
+            <span class="fq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Pricing depends on size, complexity, placement, and time. We don't publish a fixed price list because every piece is different. We are always transparent about pricing during the consultation — there are no surprise charges. Reviews consistently mention our <strong>fair and good-value pricing</strong>.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="faqT(this)">
+            <span class="fq-text">Is a deposit required?</span>
+            <span class="fq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Yes. A deposit is required to confirm your booking date. This is non-refundable if you cancel without sufficient notice, but it is <strong>deducted from the final price of your tattoo</strong>. It also ensures our artists can invest time in designing your piece before the appointment.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="faqT(this)">
+            <span class="fq-text">What payment methods do you accept?</span>
+            <span class="fq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Please enquire directly for current payment options — we'll let you know what's accepted when you confirm your booking.</div></div>
+        </div>
+      </div>
+
+      <!-- FIRST TATTOO -->
+      <div class="faq-section" id="first-tattoo">
+        <div class="faq-section-title">First Tattoos</div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="faqT(this)">
+            <span class="fq-text">I'm nervous — is that okay?</span>
+            <span class="fq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Completely normal, and we genuinely are very good at it. Our artists check in constantly throughout the session, always offer breaks, and never rush. A huge proportion of our 724 reviews are from first-timers who came in nervous and left absolutely delighted.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="faqT(this)">
+            <span class="fq-text">What should I do to prepare?</span>
+            <span class="fq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">
+            <strong>On the day:</strong> eat a good meal 2–3 hours beforehand, stay hydrated, wear comfortable clothing that gives easy access to the tattoo placement, and avoid alcohol for at least 24 hours before. Get a good night's sleep — your body heals better when it's rested, and you'll tolerate the session better too.
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="faqT(this)">
+            <span class="fq-text">Does it hurt?</span>
+            <span class="fq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Yes — tattooing involves needles and that's unavoidable. But most people find it far more manageable than expected, especially once they relax. Pain levels vary enormously by placement: ribs and spine hurt more than arms and thighs. Our artists are experienced at helping clients through it and will always tell you honestly what to expect for your chosen placement.</div></div>
+        </div>
+      </div>
+
+      <!-- DESIGN -->
+      <div class="faq-section" id="design">
+        <div class="faq-section-title">Design & Artists</div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="faqT(this)">
+            <span class="fq-text">I don't know exactly what I want — is that okay?</span>
+            <span class="fq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Yes — this is one of the most common situations and we're very good at helping. Come with a mood, a feeling, a subject, or even just a vague aesthetic reference. Our artists will work with you to develop it into something that feels right. The consultation process is specifically designed for this.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="faqT(this)">
+            <span class="fq-text">Which artist should I choose?</span>
+            <span class="fq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Tell us your idea and we'll recommend the right artist. Rowan specialises in fine line, botanicals, and memorial pieces. Ash handles versatile custom work and cover-ups. Morgan (Acid BBQ) is the Japanese and traditional specialist. No preference is also fine — we'll match you based on your description.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="faqT(this)">
+            <span class="fq-text">Can I see the design before the appointment?</span>
+            <span class="fq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Designs are typically shown on the day of your appointment, allowing time for final adjustments before we begin. This is standard practice at quality studios — sharing designs earlier creates risk of ideas being copied elsewhere. You can always request changes on the day, and we won't start until you're happy.</div></div>
+        </div>
+      </div>
+
+      <!-- COVER-UP -->
+      <div class="faq-section" id="coverup">
+        <div class="faq-section-title">Cover-Ups</div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="faqT(this)">
+            <span class="fq-text">Can you cover an old tattoo?</span>
+            <span class="fq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Yes — cover-up work is something we do regularly. We'll assess your existing tattoo honestly and design something that works over it. Not all tattoos can be fully covered in one session, and we'll always tell you the truth rather than overpromise. Send a clear photo of the existing tattoo when you enquire.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="faqT(this)">
+            <span class="fq-text">Do I need laser removal first?</span>
+            <span class="fq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Not always — it depends on the darkness and saturation of the existing tattoo. For very dark, heavily saturated pieces, some fading sessions before the cover-up can significantly expand your design options. We'll give you an honest assessment during consultation.</div></div>
+        </div>
+      </div>
+
+      <!-- STUDIO -->
+      <div class="faq-section" id="studio">
+        <div class="faq-section-title">Studio & Location</div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="faqT(this)">
+            <span class="fq-text">Where are you located?</span>
+            <span class="fq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><strong>213 Mansfield Rd, Nottingham NG1 3FS.</strong> Street parking is available on Mansfield Rd and nearby streets. The studio is accessible by bus from the city centre — ask us about the nearest stop when you book.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="faqT(this)">
+            <span class="fq-text">What are your opening hours?</span>
+            <span class="fq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">We open from 12pm Tuesday through Friday, and Saturdays by appointment. We're closed Sunday and Monday. Hours may occasionally vary — always confirm with us before travelling.</div></div>
+        </div>
+      </div>
+
+      <!-- AFTERCARE -->
+      <div class="faq-section" id="aftercare-faq">
+        <div class="faq-section-title">Aftercare</div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="faqT(this)">
+            <span class="fq-text">Do you provide an aftercare kit?</span>
+            <span class="fq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Yes — every client receives a full aftercare kit and written guidance at the end of their session, included in the price. We're also available for follow-up questions while you're healing. Multiple reviews specifically mention the aftercare kit as a highlight.</div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="faqT(this)">
+            <span class="fq-text">How long does healing take?</span>
+            <span class="fq-icon">+</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">The surface skin heals in around 2–4 weeks, during which it will peel. The deeper layers take up to 3 months to fully settle. Read our full <a href="aftercare.html">aftercare guide</a> for a phase-by-phase breakdown.</div></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div style="background:var(--bg3);border-top:1px solid var(--rule);padding:80px 60px;text-align:center;">
+  <div style="max-width:600px;margin:0 auto;" class="reveal">
+    <span class="eyebrow" style="justify-content:center;">Still Have Questions?</span>
+    <h2 style="font-family:var(--serif);font-size:clamp(32px,4vw,52px);font-weight:300;margin-bottom:16px;">Just <em style="font-style:italic;color:var(--mid);">ask us.</em></h2>
+    <p style="font-size:15px;color:var(--mid);margin-bottom:36px;">Fill in our enquiry form and Casey will get back to you within 24 hours.</p>
+    <div style="display:flex;justify-content:center;gap:14px;flex-wrap:wrap;">
+      <a href="contact.html" class="btn btn-gold">Get in Touch</a>
+      <a href="https://www.facebook.com/societythirteen" target="_blank" class="btn btn-outline">Message on Facebook</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand"><span class="f-logo">Society <span>XIII</span></span>
+      <p>Nottingham's most reviewed tattoo studio. 213 Mansfield Rd, NG1 3FS.</p>
+    </div>
+    <div class="footer-col"><h4>Studio</h4><ul>
+      <li><a href="artists.html">Artists</a></li><li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li><li><a href="reviews.html">Reviews</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Info</h4><ul>
+      <li><a href="aftercare.html">Aftercare</a></li><li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Book</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Hours</h4>
+      <div class="footer-hrs">
+        <div class="footer-hr"><span class="hd">Tue–Fri</span><span class="ht">From 12pm</span></div>
+        <div class="footer-hr"><span class="hd">Saturday</span><span class="ht">By appt.</span></div>
+        <div class="footer-hr"><span class="hd">Sun–Mon</span><span class="ht">Closed</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Society Thirteen · 213 Mansfield Rd, Nottingham NG1 3FS</p>
+    <div class="footer-tags"><span class="footer-tag">★ 5.0 · 724 Reviews</span></div>
+  </div>
+</footer>
+
+<script>
+const nav = document.getElementById('nav');
+const toggle = document.getElementById('navToggle');
+const menu = document.getElementById('mobileMenu');
+window.addEventListener('scroll', () => nav.classList.toggle('stuck', scrollY > 60));
+toggle.addEventListener('click', () => {
+  toggle.classList.toggle('open'); menu.classList.toggle('open');
+  document.body.style.overflow = menu.classList.contains('open') ? 'hidden' : '';
+});
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  toggle.classList.remove('open'); menu.classList.remove('open');
+  document.body.style.overflow = '';
+}));
+const ro = new IntersectionObserver(e => e.forEach(x => { if(x.isIntersecting) x.target.classList.add('vis'); }), {threshold:.08});
+document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
+
+function faqT(btn) {
+  const item = btn.closest('.faq-item');
+  const was = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+  if (!was) item.classList.add('open');
+}
+</script>
+</body>
+</html>

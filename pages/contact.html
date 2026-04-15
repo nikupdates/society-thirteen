@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="description" content="Book an appointment at Society Thirteen tattoo studio, Nottingham. Appointment only — fill in our enquiry form and we'll get back to you within 24 hours."/>
+<title>Book an Appointment — Society Thirteen Tattoo, Nottingham</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/style.css"/>
+<style>
+.contact-wrap {
+  max-width: 1240px; margin: 0 auto;
+  display: grid; grid-template-columns: 1fr 400px;
+  gap: 80px; align-items: start;
+}
+
+/* Form */
+.form-wrap h2 {
+  font-family: var(--serif); font-size: clamp(32px, 4.5vw, 56px);
+  font-weight: 300; line-height: .9; margin-bottom: 8px;
+}
+.form-wrap h2 em { font-style: italic; color: var(--mid); }
+.form-intro { font-size: 15px; color: var(--mid); line-height: 1.8; margin-bottom: 44px; }
+
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-full { grid-column: 1 / -1; }
+
+.form-submit {
+  margin-top: 8px;
+  background: var(--gold); color: var(--bg);
+  font-family: var(--sans); font-size: 10px; font-weight: 700;
+  letter-spacing: .22em; text-transform: uppercase;
+  padding: 16px 36px; border: none; cursor: pointer;
+  transition: background .25s; width: 100%;
+}
+.form-submit:hover { background: var(--gold2); }
+.form-submit:disabled { opacity: .5; cursor: not-allowed; }
+
+.form-note {
+  margin-top: 12px;
+  font-family: var(--sans); font-size: 10px; color: var(--dim);
+  letter-spacing: .08em; text-align: center;
+}
+
+.form-success {
+  display: none;
+  background: var(--bg3); border: 1px solid rgba(201,168,76,.3);
+  padding: 40px; text-align: center;
+}
+.form-success p {
+  font-family: var(--serif); font-size: 22px; font-weight: 300;
+  font-style: italic; color: var(--cream);
+}
+
+/* Info panel */
+.info-panel { position: sticky; top: 100px; }
+.info-card {
+  background: var(--bg3); border: 1px solid var(--rule);
+  padding: 32px; margin-bottom: 12px;
+}
+.ic-title {
+  font-family: var(--sans); font-size: 9px; font-weight: 700;
+  letter-spacing: .22em; text-transform: uppercase; color: var(--gold);
+  margin-bottom: 20px; display: block;
+}
+.info-row {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  padding: 12px 0; border-bottom: 1px solid var(--rule); gap: 20px;
+}
+.info-row:last-child { border-bottom: none; padding-bottom: 0; }
+.ir-label {
+  font-family: var(--sans); font-size: 9px; font-weight: 700;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--mid);
+  flex-shrink: 0;
+}
+.ir-value { font-size: 13px; color: var(--cream); text-align: right; line-height: 1.5; }
+.ir-value a { color: var(--gold); }
+
+.hrs-table { display: flex; flex-direction: column; gap: 8px; }
+.hr-row { display: flex; justify-content: space-between; }
+.hrd { font-family: var(--sans); font-size: 10px; font-weight: 600; color: var(--white); letter-spacing: .08em; }
+.hrt { font-size: 12px; color: var(--mid); }
+
+/* Process note */
+.process-note {
+  background: var(--bg4); border-left: 2px solid var(--gold);
+  padding: 24px; margin-top: 12px;
+}
+.pn-title {
+  font-family: var(--sans); font-size: 9px; font-weight: 700;
+  letter-spacing: .18em; text-transform: uppercase; color: var(--gold);
+  margin-bottom: 12px;
+}
+.pn-steps { display: flex; flex-direction: column; gap: 8px; }
+.pn-step {
+  font-size: 13px; color: var(--mid); padding-left: 16px; position: relative;
+}
+.pn-step::before {
+  content: attr(data-n); position: absolute; left: 0;
+  font-family: var(--sans); font-size: 9px; font-weight: 700;
+  color: var(--gold); top: 2px;
+}
+
+@media (max-width: 960px) {
+  .contact-wrap { grid-template-columns: 1fr; gap: 56px; }
+  .info-panel { position: static; }
+  .form-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../index.html">Home</a>
+  <a href="artists.html">Artists</a>
+  <a href="services.html">Services</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="reviews.html">Reviews</a>
+  <a href="aftercare.html">Aftercare</a>
+  <a href="contact.html" class="mm-book">Book Appointment</a>
+</div>
+
+<nav id="nav">
+  <a href="../index.html" class="nav-logo">Society <span>XIII</span></a>
+  <ul class="nav-center">
+    <li><a href="artists.html">Artists</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="aftercare.html">Aftercare</a></li>
+  </ul>
+  <a href="contact.html" class="nav-book btn" style="background:var(--gold);color:var(--bg);">Book Appointment</a>
+  <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-hero" style="background:var(--bg2);">
+  <div class="page-hero-inner">
+    <div>
+      <span class="eyebrow">Get In Touch</span>
+      <h1 class="page-hero-title">Book<br><em>Appointment</em></h1>
+    </div>
+    <div class="page-hero-desc">
+      Tell us your idea and we'll get back to you within 24 hours to discuss, advise, and find a date. Appointment only — no walk-ins. Every enquiry receives a personal response from Casey.
+    </div>
+  </div>
+</div>
+
+<div class="rule"></div>
+
+<section class="section">
+  <div class="contact-wrap">
+
+    <!-- FORM -->
+    <div class="form-wrap reveal">
+      <span class="eyebrow">Enquiry Form</span>
+      <h2>Tell us about<br><em>your idea.</em></h2>
+      <p class="form-intro">The more detail you give us, the better we can prepare. Reference images are very welcome — describe your idea as clearly (or as roughly) as you'd like.</p>
+
+      <form id="enquiryForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <input type="hidden" name="_subject" value="New booking enquiry — Society Thirteen"/>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="fn">First Name *</label>
+            <input type="text" id="fn" name="first_name" placeholder="First name" required/>
+          </div>
+          <div class="form-group">
+            <label for="ln">Last Name *</label>
+            <input type="text" id="ln" name="last_name" placeholder="Last name" required/>
+          </div>
+          <div class="form-group">
+            <label for="em">Email Address *</label>
+            <input type="email" id="em" name="email" placeholder="your@email.com" required/>
+          </div>
+          <div class="form-group">
+            <label for="ph">Phone (optional)</label>
+            <input type="tel" id="ph" name="phone" placeholder="+44 ..."/>
+          </div>
+          <div class="form-group form-full">
+            <label for="sv">Service</label>
+            <select id="sv" name="service">
+              <option value="">— Select a service —</option>
+              <option>Custom Tattoo</option>
+              <option>Fine Line</option>
+              <option>Japanese / Traditional</option>
+              <option>Cover-Up / Rework</option>
+              <option>Memorial Piece</option>
+              <option>Consultation Only</option>
+            </select>
+          </div>
+          <div class="form-group form-full">
+            <label for="ar">Preferred Artist</label>
+            <select id="ar" name="artist">
+              <option value="">— No preference / not sure —</option>
+              <option>Ash</option>
+              <option>Rowan</option>
+              <option>Morgan (Acid BBQ)</option>
+            </select>
+          </div>
+          <div class="form-group form-full">
+            <label for="mg">Tell us about your idea *</label>
+            <textarea id="mg" name="message" placeholder="Describe your tattoo — style, size, placement, and any reference images or inspiration. The more detail the better, but anything is welcome..." required style="min-height:180px;"></textarea>
+          </div>
+        </div>
+
+        <button type="submit" class="form-submit" id="submitBtn">Send Enquiry →</button>
+        <p class="form-note">We reply within 24 hours. A deposit is required to confirm your booking date.</p>
+      </form>
+
+      <div class="form-success" id="formSuccess">
+        <p>"Enquiry received — we'll be in touch very soon."</p>
+        <p style="font-family:var(--sans);font-size:10px;color:var(--mid);margin-top:12px;letter-spacing:.12em;text-transform:uppercase;">Society Thirteen · Nottingham</p>
+      </div>
+    </div>
+
+    <!-- INFO PANEL -->
+    <div class="info-panel">
+      <div class="info-card reveal reveal-d1">
+        <span class="ic-title">Studio Information</span>
+        <div class="info-row">
+          <span class="ir-label">Address</span>
+          <span class="ir-value">213 Mansfield Rd<br>Nottingham, NG1 3FS</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label">Facebook</span>
+          <span class="ir-value"><a href="https://www.facebook.com/societythirteen" target="_blank">facebook.com/<br>societythirteen</a></span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label">Booking</span>
+          <span class="ir-value">Appointment only<br>No walk-ins</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label">Response</span>
+          <span class="ir-value">Within 24 hours</span>
+        </div>
+        <div class="info-row">
+          <span class="ir-label">Parking</span>
+          <span class="ir-value">Street parking on<br>Mansfield Rd &amp; nearby</span>
+        </div>
+      </div>
+
+      <div class="info-card reveal reveal-d2">
+        <span class="ic-title">Opening Hours</span>
+        <div class="hrs-table">
+          <div class="hr-row"><span class="hrd">Tuesday – Friday</span><span class="hrt">12pm – appt.</span></div>
+          <div class="hr-row"><span class="hrd">Saturday</span><span class="hrt">By appointment</span></div>
+          <div class="hr-row"><span class="hrd">Sunday – Monday</span><span class="hrt">Closed</span></div>
+        </div>
+        <p style="font-size:11px;color:var(--dim);margin-top:16px;font-style:italic;">Hours may vary — always confirm before travelling.</p>
+      </div>
+
+      <div class="process-note reveal reveal-d3">
+        <div class="pn-title">What Happens Next</div>
+        <div class="pn-steps">
+          <div class="pn-step" data-n="1.">Casey replies within 24 hours to discuss your idea</div>
+          <div class="pn-step" data-n="2.">We match you with the right artist and discuss design</div>
+          <div class="pn-step" data-n="3.">A deposit confirms your booking date</div>
+          <div class="pn-step" data-n="4.">Your artist prepares a custom design in advance</div>
+          <div class="pn-step" data-n="5.">Tattoo day — aftercare kit included</div>
+        </div>
+      </div>
+
+      <div class="info-card reveal reveal-d4" style="margin-top:12px;">
+        <span class="ic-title">★ 5.0 · 724 Reviews</span>
+        <p style="font-size:14px;color:var(--mid);font-style:italic;line-height:1.75;">"Friendly staff, great service and good prices."</p>
+        <p style="font-family:var(--sans);font-size:9px;color:var(--dim);margin-top:8px;letter-spacing:.12em;text-transform:uppercase;">Sentiment from 724 Google reviews</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MAP -->
+<div class="map-strip">
+  <p><strong>Society Thirteen</strong> · 213 Mansfield Rd, Nottingham NG1 3FS</p>
+  <div class="map-btns">
+    <a href="https://maps.google.com/?q=213+Mansfield+Rd+Nottingham+NG1+3FS" target="_blank" class="map-btn mb-g">Open in Maps</a>
+    <a href="https://maps.google.com/?q=213+Mansfield+Rd+Nottingham+NG1+3FS" target="_blank" class="map-btn mb-o">Get Directions</a>
+  </div>
+</div>
+<div class="map-frame">
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2404.2!2d-1.1487!3d52.9611!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4879c1c5a7b7f0b1%3A0x1234567890abcdef!2s213%20Mansfield%20Rd%2C%20Nottingham%20NG1%203FS!5e0!3m2!1sen!2suk!4v1711825200000!5m2!1sen!2suk"
+    loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Society Thirteen location"></iframe>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand"><span class="f-logo">Society <span>XIII</span></span>
+      <p>Nottingham's most reviewed tattoo studio. 213 Mansfield Rd, NG1 3FS.</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/societythirteen" target="_blank">f</a>
+        <a href="https://maps.google.com/?q=213+Mansfield+Rd+Nottingham" target="_blank">⊕</a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Studio</h4><ul>
+      <li><a href="artists.html">Artists</a></li><li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li><li><a href="reviews.html">Reviews</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Info</h4><ul>
+      <li><a href="aftercare.html">Aftercare</a></li><li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Book</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Hours</h4>
+      <div class="footer-hrs">
+        <div class="footer-hr"><span class="hd">Tue–Fri</span><span class="ht">From 12pm</span></div>
+        <div class="footer-hr"><span class="hd">Saturday</span><span class="ht">By appt.</span></div>
+        <div class="footer-hr"><span class="hd">Sun–Mon</span><span class="ht">Closed</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Society Thirteen · 213 Mansfield Rd, Nottingham NG1 3FS</p>
+    <div class="footer-tags"><span class="footer-tag">★ 5.0 · 724 Reviews</span><span class="footer-tag">Appointment Only</span></div>
+  </div>
+</footer>
+
+<script>
+const nav = document.getElementById('nav');
+const toggle = document.getElementById('navToggle');
+const menu = document.getElementById('mobileMenu');
+window.addEventListener('scroll', () => nav.classList.toggle('stuck', scrollY > 60));
+toggle.addEventListener('click', () => {
+  toggle.classList.toggle('open'); menu.classList.toggle('open');
+  document.body.style.overflow = menu.classList.contains('open') ? 'hidden' : '';
+});
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  toggle.classList.remove('open'); menu.classList.remove('open');
+  document.body.style.overflow = '';
+}));
+const ro = new IntersectionObserver(e => e.forEach(x => { if(x.isIntersecting) x.target.classList.add('vis'); }), {threshold:.08});
+document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
+
+document.getElementById('enquiryForm').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  const btn = document.getElementById('submitBtn');
+  btn.textContent = 'Sending…'; btn.disabled = true;
+  try {
+    const r = await fetch(this.action, {
+      method: 'POST', body: new FormData(this),
+      headers: { Accept: 'application/json' }
+    });
+    if (r.ok) {
+      this.style.display = 'none';
+      document.getElementById('formSuccess').style.display = 'block';
+    } else {
+      btn.textContent = 'Failed — please message us on Facebook.';
+      btn.disabled = false;
+    }
+  } catch {
+    btn.textContent = 'Error — please message us on Facebook.';
+    btn.disabled = false;
+  }
+});
+</script>
+</body>
+</html>

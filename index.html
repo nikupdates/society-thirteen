@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="description" content="Society Thirteen — Nottingham's most reviewed tattoo studio. 5.0 stars, 724 reviews. Custom tattoos, fine line, Japanese. 213 Mansfield Rd, Nottingham."/>
+<title>Society Thirteen — Tattoo Studio, Nottingham</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css"/>
+<style>
+
+/* ══ HERO ══ */
+#hero {
+  position: relative; min-height: 100vh;
+  display: grid; grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+}
+
+.hero-visual {
+  position: relative; overflow: hidden;
+}
+.hero-visual-bg {
+  position: absolute; inset: 0;
+  background: var(--bg3);
+  display: flex; align-items: center; justify-content: center;
+}
+/* Decorative tattoo-inspired pattern */
+.hero-visual-bg::before {
+  content: '';
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 80% 80% at 50% 50%, rgba(201,168,76,.06) 0%, transparent 70%),
+    repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 40px,
+      rgba(201,168,76,.02) 40px,
+      rgba(201,168,76,.02) 41px
+    );
+}
+.hero-numeral {
+  font-family: var(--serif);
+  font-size: 28vw; font-weight: 300;
+  color: rgba(201,168,76,.06);
+  line-height: 1; letter-spacing: -.04em;
+  user-select: none; position: relative;
+  animation: pulse-gold 6s ease-in-out infinite;
+}
+@keyframes pulse-gold {
+  0%, 100% { opacity: .6; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.02); }
+}
+.hero-visual::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg, transparent 60%, var(--bg) 100%);
+  pointer-events: none;
+}
+.hero-badge {
+  position: absolute; bottom: 40px; left: 40px; z-index: 2;
+  border: 1px solid var(--gold-dim);
+  background: rgba(8,8,7,.9);
+  padding: 18px 22px;
+  backdrop-filter: blur(8px);
+}
+.hb-rating {
+  font-family: var(--serif); font-size: 32px; font-weight: 300;
+  color: var(--gold); line-height: 1; margin-bottom: 4px;
+}
+.hb-stars { display: flex; gap: 2px; margin-bottom: 6px; }
+.hb-stars span { color: var(--gold); font-size: 11px; }
+.hb-text {
+  font-family: var(--sans); font-size: 9px; font-weight: 600;
+  letter-spacing: .16em; text-transform: uppercase; color: var(--mid);
+}
+
+.hero-content {
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 160px 60px 72px 52px;
+  background: var(--bg); position: relative; z-index: 2;
+}
+
+.hero-location {
+  display: flex; align-items: center; gap: 10px;
+  margin-bottom: 36px;
+  opacity: 0; animation: slideUp .7s ease .2s forwards;
+}
+.hl-dot { width: 6px; height: 6px; background: var(--gold); border-radius: 50%; }
+.hl-text {
+  font-family: var(--sans); font-size: 9px; font-weight: 600;
+  letter-spacing: .22em; text-transform: uppercase; color: var(--mid);
+}
+
+h1 {
+  font-family: var(--serif);
+  font-size: clamp(52px, 7vw, 96px);
+  font-weight: 300; line-height: .88; letter-spacing: -.02em;
+  color: var(--white); margin-bottom: 36px;
+  opacity: 0; animation: slideUp .9s ease .3s forwards;
+}
+h1 em {
+  font-style: italic; color: var(--mid);
+  display: block; font-size: .65em; margin-bottom: 8px;
+}
+h1 strong { font-weight: 600; }
+
+.hero-tagline {
+  font-size: 16px; font-weight: 300; color: var(--mid);
+  max-width: 400px; line-height: 1.8; margin-bottom: 44px;
+  opacity: 0; animation: slideUp .8s ease .5s forwards;
+}
+.hero-tagline strong { color: var(--white); font-weight: 400; }
+
+.hero-actions {
+  display: flex; gap: 14px; flex-wrap: wrap;
+  margin-bottom: 56px;
+  opacity: 0; animation: slideUp .8s ease .65s forwards;
+}
+
+.hero-trust {
+  display: flex; gap: 28px; flex-wrap: wrap;
+  opacity: 0; animation: slideUp .8s ease .8s forwards;
+  padding-top: 32px; border-top: 1px solid var(--rule);
+}
+.ht-item {
+  display: flex; align-items: center; gap: 8px;
+}
+.ht-icon { color: var(--gold); font-size: 14px; }
+.ht-label {
+  font-family: var(--sans); font-size: 9px; font-weight: 600;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--mid);
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* ══ ABOUT STRIP ══ */
+#about-strip {
+  padding: 100px 60px;
+  background: var(--bg);
+}
+.about-strip-grid {
+  max-width: 1240px; margin: 0 auto;
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 100px; align-items: center;
+}
+.as-text h2 {
+  font-family: var(--serif); font-size: clamp(38px, 5vw, 64px);
+  font-weight: 300; line-height: .9; margin-bottom: 28px;
+}
+.as-text h2 em { font-style: italic; color: var(--mid); }
+.as-text p {
+  font-size: 16px; color: var(--mid); line-height: 1.85; margin-bottom: 14px;
+}
+.as-text p:first-of-type {
+  font-size: 18px; color: var(--cream); font-style: italic;
+}
+.as-text .btn { margin-top: 28px; }
+
+.as-pillars {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1px;
+  background: var(--rule);
+}
+.pillar {
+  background: var(--bg2); padding: 32px 28px;
+  transition: background .2s;
+}
+.pillar:hover { background: var(--bg3); }
+.pillar-icon { font-size: 20px; margin-bottom: 12px; }
+.pillar-title {
+  font-family: var(--sans); font-size: 10px; font-weight: 700;
+  letter-spacing: .18em; text-transform: uppercase;
+  color: var(--white); margin-bottom: 8px;
+}
+.pillar-desc { font-size: 13px; color: var(--mid); line-height: 1.65; }
+
+/* ══ SERVICES PREVIEW ══ */
+#services-preview {
+  background: var(--bg2);
+  padding: 100px 60px;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+.sp-header {
+  max-width: 1240px; margin: 0 auto 64px;
+  display: flex; align-items: flex-end; justify-content: space-between;
+}
+.sp-grid {
+  max-width: 1240px; margin: 0 auto;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+  background: var(--rule);
+}
+.service-card {
+  background: var(--bg3); padding: 44px 36px;
+  transition: background .25s;
+  position: relative; overflow: hidden;
+}
+.service-card::after {
+  content: ''; position: absolute;
+  bottom: 0; left: 0; right: 0; height: 2px;
+  background: var(--gold); transform: scaleX(0);
+  transform-origin: left; transition: transform .35s;
+}
+.service-card:hover { background: var(--bg4); }
+.service-card:hover::after { transform: scaleX(1); }
+.sc-num {
+  font-family: var(--serif); font-size: 48px; font-weight: 300;
+  color: rgba(201,168,76,.15); line-height: 1;
+  margin-bottom: 20px; letter-spacing: -.04em;
+}
+.sc-title {
+  font-family: var(--serif); font-size: 24px; font-weight: 300;
+  color: var(--white); margin-bottom: 12px; line-height: 1.2;
+}
+.sc-title em { font-style: italic; color: var(--mid); }
+.sc-desc { font-size: 14px; color: var(--mid); line-height: 1.75; }
+
+/* ══ REVIEWS STRIP ══ */
+#reviews-strip {
+  padding: 100px 60px;
+  background: var(--bg);
+}
+.rs-header {
+  max-width: 1240px; margin: 0 auto 60px;
+  display: flex; align-items: flex-end; justify-content: space-between;
+}
+.rs-score {
+  display: flex; align-items: center; gap: 16px;
+}
+.rs-num {
+  font-family: var(--serif); font-size: 56px; font-weight: 300;
+  color: var(--gold); line-height: 1; letter-spacing: -.02em;
+}
+.rs-detail { display: flex; flex-direction: column; gap: 4px; }
+.rs-stars { display: flex; gap: 3px; }
+.rs-stars span { color: var(--gold); font-size: 13px; }
+.rs-count {
+  font-family: var(--sans); font-size: 9px; font-weight: 600;
+  letter-spacing: .16em; text-transform: uppercase; color: var(--mid);
+}
+.reviews-grid {
+  max-width: 1240px; margin: 0 auto;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+  background: var(--rule);
+}
+
+/* ══ PROCESS STRIP ══ */
+#process {
+  background: var(--bg2); padding: 100px 60px;
+  border-top: 1px solid var(--rule);
+}
+.process-grid {
+  max-width: 1240px; margin: 60px auto 0;
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 0; background: var(--rule);
+}
+.process-step {
+  background: var(--bg3); padding: 44px 32px;
+  position: relative;
+}
+.ps-num {
+  font-family: var(--serif); font-size: 56px; font-weight: 300;
+  color: var(--gold-dim); line-height: 1; margin-bottom: 20px;
+}
+.ps-title {
+  font-family: var(--sans); font-size: 10px; font-weight: 700;
+  letter-spacing: .18em; text-transform: uppercase;
+  color: var(--white); margin-bottom: 12px;
+}
+.ps-desc { font-size: 14px; color: var(--mid); line-height: 1.7; }
+.ps-arrow {
+  position: absolute; top: 44px; right: -12px; z-index: 2;
+  width: 24px; height: 24px;
+  background: var(--bg); border: 1px solid var(--rule);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--gold); font-size: 12px;
+}
+.process-step:last-child .ps-arrow { display: none; }
+
+/* ══ CTA BAND ══ */
+#cta-band {
+  background: var(--bg3); padding: 80px 60px;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  text-align: center; position: relative; overflow: hidden;
+}
+#cta-band::before {
+  content: 'XIII';
+  position: absolute; left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--serif); font-size: 30vw; font-weight: 300;
+  color: rgba(201,168,76,.025); pointer-events: none;
+  white-space: nowrap; line-height: 1; letter-spacing: -.04em;
+}
+.cta-inner { position: relative; z-index: 1; max-width: 700px; margin: 0 auto; }
+.cta-inner h2 {
+  font-family: var(--serif); font-size: clamp(38px, 5vw, 68px);
+  font-weight: 300; line-height: .9; margin-bottom: 24px;
+}
+.cta-inner h2 em { font-style: italic; color: var(--mid); }
+.cta-inner p { font-size: 16px; color: var(--mid); line-height: 1.8; margin-bottom: 40px; }
+.cta-btns { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+.cta-note {
+  margin-top: 20px;
+  font-family: var(--sans); font-size: 9px; font-weight: 600;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--dim);
+}
+
+/* ══ RESPONSIVE ══ */
+@media (max-width: 1024px) {
+  #hero { grid-template-columns: 1fr; }
+  .hero-visual { min-height: 40vh; }
+  .hero-visual::after { background: linear-gradient(180deg, transparent 60%, var(--bg) 100%); }
+  .hero-content { padding: 48px 32px 64px; }
+  h1 { font-size: clamp(44px, 10vw, 80px); }
+
+  .about-strip-grid { grid-template-columns: 1fr; gap: 56px; }
+  .sp-header { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .sp-grid { grid-template-columns: 1fr 1fr; }
+  .reviews-grid { grid-template-columns: 1fr; }
+  .rs-header { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .process-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 768px) {
+  .as-pillars { grid-template-columns: 1fr; }
+  .sp-grid { grid-template-columns: 1fr; }
+  .process-grid { grid-template-columns: 1fr; }
+  .ps-arrow { display: none; }
+  .hero-badge { display: none; }
+  #about-strip, #services-preview, #reviews-strip, #process, #cta-band { padding: 72px 24px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ══ MOBILE MENU ══ -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="pages/artists.html">Artists</a>
+  <a href="pages/services.html">Services</a>
+  <a href="pages/gallery.html">Gallery</a>
+  <a href="pages/reviews.html">Reviews</a>
+  <a href="pages/aftercare.html">Aftercare</a>
+  <a href="pages/contact.html" class="mm-book">Book Appointment</a>
+</div>
+
+<!-- ══ NAV ══ -->
+<nav id="nav">
+  <a href="index.html" class="nav-logo">Society <span>XIII</span></a>
+  <ul class="nav-center">
+    <li><a href="pages/artists.html">Artists</a></li>
+    <li><a href="pages/services.html">Services</a></li>
+    <li><a href="pages/gallery.html">Gallery</a></li>
+    <li><a href="pages/reviews.html">Reviews</a></li>
+    <li><a href="pages/aftercare.html">Aftercare</a></li>
+  </ul>
+  <a href="pages/contact.html" class="nav-book btn">Book Appointment</a>
+  <div class="nav-toggle" id="navToggle">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <div class="hero-visual">
+    <div class="hero-visual-bg">
+      <div class="hero-numeral">XIII</div>
+    </div>
+    <div class="hero-badge">
+      <div class="hb-rating">5.0</div>
+      <div class="hb-stars">
+        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+      </div>
+      <div class="hb-text">724 Google Reviews</div>
+    </div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-location">
+      <div class="hl-dot"></div>
+      <span class="hl-text">213 Mansfield Rd, Nottingham NG1 3FS</span>
+    </div>
+
+    <h1>
+      <em>Nottingham's finest</em>
+      Tattoo<br>Studio
+    </h1>
+
+    <p class="hero-tagline">
+      Custom work crafted with <strong>precision and care</strong> — from first tattoos to complex cover-ups. Appointment only. <strong>5.0 stars</strong> across 724 reviews.
+    </p>
+
+    <div class="hero-actions">
+      <a href="pages/contact.html" class="btn btn-gold">Book Appointment</a>
+      <a href="pages/artists.html" class="btn btn-outline">Meet the Artists</a>
+    </div>
+
+    <div class="hero-trust">
+      <div class="ht-item">
+        <span class="ht-icon">★</span>
+        <span class="ht-label">5.0 · 724 Reviews</span>
+      </div>
+      <div class="ht-item">
+        <span class="ht-icon">◈</span>
+        <span class="ht-label">Appointment Only</span>
+      </div>
+      <div class="ht-item">
+        <span class="ht-icon">◎</span>
+        <span class="ht-label">Aftercare Included</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ STAT BAR ══ -->
+<div class="stat-bar">
+  <div class="sb">
+    <div class="sb-num">5.0<sup>★</sup></div>
+    <div class="sb-lbl">Google Rating</div>
+  </div>
+  <div class="sb">
+    <div class="sb-num">724</div>
+    <div class="sb-lbl">Five-Star Reviews</div>
+  </div>
+  <div class="sb">
+    <div class="sb-num">3<sup>+</sup></div>
+    <div class="sb-lbl">Expert Artists</div>
+  </div>
+  <div class="sb">
+    <div class="sb-num">10<sup>+</sup></div>
+    <div class="sb-lbl">Years Combined Exp.</div>
+  </div>
+</div>
+
+<!-- ══ ABOUT STRIP ══ -->
+<section id="about-strip">
+  <div class="about-strip-grid">
+    <div class="as-text reveal">
+      <span class="eyebrow">About the Studio</span>
+      <h2>Where <em>art</em><br>meets skin.</h2>
+      <p>A boutique tattoo studio on Mansfield Road, Nottingham — known for meticulous craft, warm welcome, and an unwavering commitment to client comfort.</p>
+      <p>Whether you're stepping in for your very first tattoo or adding to a collection, our artists take the time to understand your vision and bring it to life with precision and care.</p>
+      <p>Every piece is <strong>fully custom</strong>. No templates, no rush, no walk-ins. Just thoughtful work, done right.</p>
+      <a href="pages/artists.html" class="btn btn-outline-gold" style="margin-top:28px;display:inline-block;">Meet Our Artists →</a>
+    </div>
+
+    <div class="as-pillars reveal reveal-d2">
+      <div class="pillar">
+        <div class="pillar-icon">◎</div>
+        <div class="pillar-title">Custom Designs</div>
+        <div class="pillar-desc">Every tattoo is drawn specifically for you — no flash, no off-the-shelf designs.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">◈</div>
+        <div class="pillar-title">Clean & Safe</div>
+        <div class="pillar-desc">Sterile environment, medical-grade equipment, full aftercare kit included.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">◇</div>
+        <div class="pillar-title">Appointment Only</div>
+        <div class="pillar-desc">No walk-ins — so you always have our full, undivided attention.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">✦</div>
+        <div class="pillar-title">First-Timer Friendly</div>
+        <div class="pillar-desc">Our artists are calm, patient, and experienced with nervous clients.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SERVICES PREVIEW ══ -->
+<section id="services-preview">
+  <div class="sp-header reveal">
+    <div>
+      <span class="eyebrow">What We Do</span>
+      <h2 class="section-title">Our <em>Services</em></h2>
+    </div>
+    <a href="pages/services.html" class="btn btn-outline">View All Services →</a>
+  </div>
+  <div class="sp-grid">
+    <div class="service-card reveal">
+      <div class="sc-num">01</div>
+      <div class="sc-title">Custom <em>Tattoo</em></div>
+      <div class="sc-desc">Original artwork designed around your idea, placement, and skin. Fully bespoke from first sketch to finished piece.</div>
+    </div>
+    <div class="service-card reveal reveal-d1">
+      <div class="sc-num">02</div>
+      <div class="sc-title">Fine <em>Line</em></div>
+      <div class="sc-desc">Delicate, precise linework requiring exceptional technical skill. Ideal for florals, portraits, and minimalist pieces.</div>
+    </div>
+    <div class="service-card reveal reveal-d2">
+      <div class="sc-num">03</div>
+      <div class="sc-title">Japanese & <em>Traditional</em></div>
+      <div class="sc-desc">Bold, richly detailed irezumi-inspired work with deep cultural heritage and timeless composition.</div>
+    </div>
+    <div class="service-card reveal reveal-d3">
+      <div class="sc-num">04</div>
+      <div class="sc-title">Cover-Up & <em>Rework</em></div>
+      <div class="sc-desc">Transform or conceal an existing tattoo. Honest assessment and clever design to make the old invisible.</div>
+    </div>
+    <div class="service-card reveal reveal-d1">
+      <div class="sc-num">05</div>
+      <div class="sc-title">Memorial <em>Pieces</em></div>
+      <div class="sc-desc">Permanent tributes for the ones you love. Rowan specialises in emotionally meaningful memorial work.</div>
+    </div>
+    <div class="service-card reveal reveal-d2">
+      <div class="sc-num">06</div>
+      <div class="sc-title">Consultation <em>Only</em></div>
+      <div class="sc-desc">Not sure yet? Come in for a no-pressure consultation to discuss your idea and get expert advice.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ REVIEWS STRIP ══ -->
+<section id="reviews-strip">
+  <div class="rs-header reveal">
+    <div>
+      <span class="eyebrow">What Clients Say</span>
+      <h2 class="section-title">724 reasons <em>to choose us.</em></h2>
+    </div>
+    <div>
+      <div class="rs-score">
+        <div class="rs-num">5.0</div>
+        <div class="rs-detail">
+          <div class="rs-stars">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+          </div>
+          <div class="rs-count">724 Google Reviews</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card reveal">
+      <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="rc-text">I got my first tattoo here 4 weeks ago now. I got leaves running down my upper arm done by Rowan and I couldn't be happier. The whole experience was great and so friendly.</p>
+      <div class="rc-author">Jacob Farquhar</div>
+      <div class="rc-date">4 months ago · First tattoo</div>
+    </div>
+    <div class="review-card reveal reveal-d1">
+      <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="rc-text">Had such a great experience at S13 for my first tattoo — right from the start I felt comfortable and completely looked after. Couldn't recommend more highly.</p>
+      <div class="rc-author">Craig Bates</div>
+      <div class="rc-date">6 months ago · First tattoo</div>
+    </div>
+    <div class="review-card reveal reveal-d2">
+      <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="rc-text">Got my first tattoo from Rowan to immortalise my darling Luna. Rowan was so accommodating, checked in on me, offered breaks, and made my friend feel so welcome too.</p>
+      <div class="rc-author">Isabella Armstrong</div>
+      <div class="rc-date">9 months ago · Memorial piece</div>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:48px;">
+    <a href="pages/reviews.html" class="btn btn-outline">Read All Reviews →</a>
+  </div>
+</section>
+
+<!-- ══ PROCESS ══ -->
+<section id="process">
+  <div class="inner">
+    <span class="eyebrow reveal">How It Works</span>
+    <h2 class="section-title reveal reveal-d1">From idea<br><em>to ink.</em></h2>
+  </div>
+  <div class="process-grid" style="max-width:1240px;margin:60px auto 0;">
+    <div class="process-step reveal">
+      <div class="ps-num">01</div>
+      <div class="ps-title">Enquire</div>
+      <div class="ps-desc">Fill in our booking form with your idea, size, placement, and any reference images. Casey will reply within 24 hours.</div>
+      <div class="ps-arrow">→</div>
+    </div>
+    <div class="process-step reveal reveal-d1">
+      <div class="ps-num">02</div>
+      <div class="ps-title">Consultation</div>
+      <div class="ps-desc">We discuss the design, refine your concept, recommend an artist, and agree on sizing and placement.</div>
+      <div class="ps-arrow">→</div>
+    </div>
+    <div class="process-step reveal reveal-d2">
+      <div class="ps-num">03</div>
+      <div class="ps-title">Confirm & Deposit</div>
+      <div class="ps-desc">A deposit secures your booking date and goes towards your final price. Design is prepared in advance.</div>
+      <div class="ps-arrow">→</div>
+    </div>
+    <div class="process-step reveal reveal-d3">
+      <div class="ps-num">04</div>
+      <div class="ps-title">Tattoo Day</div>
+      <div class="ps-desc">Come in relaxed. Your artist walks you through the design, checks everything, then gets to work. Aftercare kit included.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA BAND ══ -->
+<section id="cta-band">
+  <div class="cta-inner reveal">
+    <span class="eyebrow" style="justify-content:center;">Ready?</span>
+    <h2>Start your<br><em>tattoo journey.</em></h2>
+    <p>We reply within 24 hours. No walk-ins — every client gets our full focus.</p>
+    <div class="cta-btns">
+      <a href="pages/contact.html" class="btn btn-gold">Book Appointment</a>
+      <a href="pages/gallery.html" class="btn btn-outline">View Our Work</a>
+    </div>
+    <p class="cta-note">Appointment only · Nottingham, NG1 3FS · Opens Tue from 12pm</p>
+  </div>
+</section>
+
+<!-- ══ MAP ══ -->
+<div class="map-strip">
+  <p><strong>Society Thirteen</strong> · 213 Mansfield Rd, Nottingham NG1 3FS</p>
+  <div class="map-btns">
+    <a href="https://maps.google.com/?q=213+Mansfield+Rd+Nottingham+NG1+3FS" target="_blank" class="map-btn mb-g">Open in Maps</a>
+    <a href="https://maps.google.com/?q=213+Mansfield+Rd+Nottingham+NG1+3FS" target="_blank" class="map-btn mb-o">Get Directions</a>
+  </div>
+</div>
+<div class="map-frame">
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2404.2!2d-1.1487!3d52.9611!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4879c1c5a7b7f0b1%3A0x1234567890abcdef!2s213%20Mansfield%20Rd%2C%20Nottingham%20NG1%203FS!5e0!3m2!1sen!2suk!4v1711825200000!5m2!1sen!2suk"
+    loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Society Thirteen location"></iframe>
+</div>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="f-logo">Society <span>XIII</span></span>
+      <p>Nottingham's most reviewed tattoo studio. Custom work, fine line, Japanese and cover-ups at 213 Mansfield Rd.</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/societythirteen" target="_blank">f</a>
+        <a href="https://maps.google.com/?q=213+Mansfield+Rd+Nottingham" target="_blank">⊕</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Studio</h4>
+      <ul>
+        <li><a href="pages/artists.html">Our Artists</a></li>
+        <li><a href="pages/services.html">Services</a></li>
+        <li><a href="pages/gallery.html">Gallery</a></li>
+        <li><a href="pages/reviews.html">Reviews</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Information</h4>
+      <ul>
+        <li><a href="pages/aftercare.html">Aftercare Guide</a></li>
+        <li><a href="pages/faq.html">FAQ</a></li>
+        <li><a href="pages/contact.html">Book Appointment</a></li>
+        <li><a href="https://maps.google.com/?q=213+Mansfield+Rd+Nottingham" target="_blank">Find Us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Hours</h4>
+      <div class="footer-hrs">
+        <div class="footer-hr"><span class="hd">Tue – Fri</span><span class="ht">From 12pm</span></div>
+        <div class="footer-hr"><span class="hd">Saturday</span><span class="ht">By appointment</span></div>
+        <div class="footer-hr"><span class="hd">Sun – Mon</span><span class="ht">Closed</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Society Thirteen · 213 Mansfield Rd, Nottingham NG1 3FS</p>
+    <div class="footer-tags">
+      <span class="footer-tag">★ 5.0 · 724 Reviews</span>
+      <span class="footer-tag">Appointment Only</span>
+      <span class="footer-tag">Nottingham's Most Reviewed</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const nav = document.getElementById('nav');
+const toggle = document.getElementById('navToggle');
+const menu = document.getElementById('mobileMenu');
+
+window.addEventListener('scroll', () => nav.classList.toggle('stuck', scrollY > 60));
+
+toggle.addEventListener('click', () => {
+  toggle.classList.toggle('open');
+  menu.classList.toggle('open');
+  document.body.style.overflow = menu.classList.contains('open') ? 'hidden' : '';
+});
+
+menu.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => {
+    toggle.classList.remove('open');
+    menu.classList.remove('open');
+    document.body.style.overflow = '';
+  });
+});
+
+const ro = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('vis'); });
+}, { threshold: 0.08 });
+document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
+</script>
+</body>
+</html>

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="description" content="Gallery of tattoo work by Society Thirteen artists — Ash, Rowan, and Morgan. Custom tattoos, fine line, Japanese and memorial pieces, Nottingham."/>
+<title>Gallery — Society Thirteen Tattoo, Nottingham</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/style.css"/>
+<style>
+/* Filter bar */
+.filter-bar {
+  background: var(--bg2); border-bottom: 1px solid var(--rule);
+  padding: 20px 60px;
+  position: sticky; top: 60px; z-index: 50;
+}
+.filter-inner {
+  max-width: 1240px; margin: 0 auto;
+  display: flex; gap: 10px; flex-wrap: wrap;
+}
+.filter-btn {
+  font-family: var(--sans); font-size: 9px; font-weight: 600;
+  letter-spacing: .18em; text-transform: uppercase;
+  padding: 8px 18px; cursor: pointer; transition: all .2s;
+  background: transparent; border: 1px solid var(--rule); color: var(--mid);
+}
+.filter-btn.active,
+.filter-btn:hover { border-color: var(--gold); color: var(--gold); }
+.filter-btn.active { background: var(--gold-dim); }
+
+/* Gallery grid */
+.gallery-grid {
+  max-width: 1240px; margin: 0 auto;
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 1px; background: var(--rule);
+}
+.gallery-item {
+  position: relative; overflow: hidden;
+  background: var(--bg3);
+  aspect-ratio: 1;
+  cursor: pointer;
+  transition: opacity .2s;
+}
+.gallery-item.hidden { display: none; }
+.gallery-item:hover .gi-overlay { opacity: 1; }
+
+/* Placeholder art */
+.gi-art {
+  width: 100%; height: 100%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--serif); font-size: 72px; font-weight: 300;
+  color: rgba(201,168,76,.08); letter-spacing: -.04em;
+  position: relative; overflow: hidden;
+}
+.gi-art::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse 70% 70% at 50% 50%, rgba(201,168,76,.05) 0%, transparent 70%);
+}
+/* Each placeholder has a unique pattern */
+.gi-art.p1 { background: linear-gradient(135deg, #0E0E0D 0%, #151514 100%); }
+.gi-art.p2 { background: linear-gradient(225deg, #0E0E0D 0%, #1A1A18 100%); }
+.gi-art.p3 { background: linear-gradient(45deg, #131312 0%, #111110 100%); }
+.gi-art.p4 { background: linear-gradient(315deg, #0C0C0B 0%, #181817 100%); }
+
+.gi-overlay {
+  position: absolute; inset: 0;
+  background: rgba(8,8,7,.88);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 8px; opacity: 0; transition: opacity .3s;
+  padding: 20px;
+}
+.gi-label {
+  font-family: var(--sans); font-size: 9px; font-weight: 700;
+  letter-spacing: .18em; text-transform: uppercase; color: var(--gold);
+}
+.gi-artist {
+  font-family: var(--serif); font-size: 15px; font-style: italic; color: var(--cream);
+}
+.gi-style {
+  font-family: var(--sans); font-size: 9px; color: var(--mid);
+  letter-spacing: .1em; text-transform: uppercase;
+}
+
+/* Featured large item */
+.gallery-item.large {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+/* Notice bar */
+.notice-bar {
+  background: var(--bg3); border-bottom: 1px solid var(--rule);
+  padding: 16px 60px; text-align: center;
+}
+.notice-bar p {
+  font-family: var(--sans); font-size: 10px; font-weight: 600;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--mid);
+}
+.notice-bar a { color: var(--gold); }
+
+/* Social CTA */
+.social-cta {
+  max-width: 1240px; margin: 60px auto 0;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--rule);
+}
+.sc-card {
+  background: var(--bg3); padding: 52px 48px;
+}
+.sc-card h3 {
+  font-family: var(--serif); font-size: clamp(26px, 3vw, 38px);
+  font-weight: 300; margin-bottom: 12px;
+}
+.sc-card h3 em { font-style: italic; color: var(--mid); }
+.sc-card p { font-size: 14px; color: var(--mid); line-height: 1.75; margin-bottom: 28px; }
+
+@media (max-width: 1024px) { .gallery-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 768px) {
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .gallery-item.large { grid-column: span 1; grid-row: span 1; }
+  .filter-bar { padding: 16px 24px; }
+  .notice-bar { padding: 14px 24px; }
+  .social-cta { grid-template-columns: 1fr; }
+  .sc-card { padding: 36px 24px; }
+}
+</style>
+</head>
+<body>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../index.html">Home</a>
+  <a href="artists.html">Artists</a>
+  <a href="services.html">Services</a>
+  <a href="gallery.html" class="active">Gallery</a>
+  <a href="reviews.html">Reviews</a>
+  <a href="aftercare.html">Aftercare</a>
+  <a href="contact.html" class="mm-book">Book Appointment</a>
+</div>
+
+<nav id="nav">
+  <a href="../index.html" class="nav-logo">Society <span>XIII</span></a>
+  <ul class="nav-center">
+    <li><a href="artists.html">Artists</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="gallery.html" class="active">Gallery</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="aftercare.html">Aftercare</a></li>
+  </ul>
+  <a href="contact.html" class="nav-book btn">Book Appointment</a>
+  <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div>
+      <span class="eyebrow">Our Work</span>
+      <h1 class="page-hero-title">The<br><em>Gallery</em></h1>
+    </div>
+    <div class="page-hero-desc">
+      A selection of pieces from across the studio — custom tattoos, fine line florals, Japanese compositions, cover-ups, and memorial work. Every piece shown was made for a real client, designed from scratch.
+    </div>
+  </div>
+</div>
+
+<!-- NOTICE -->
+<div class="notice-bar">
+  <p>For the full portfolio, visit us on <a href="https://www.facebook.com/societythirteen" target="_blank">Facebook</a> or book a consultation to view the artists' work in person.</p>
+</div>
+
+<!-- FILTER -->
+<div class="filter-bar">
+  <div class="filter-inner">
+    <button class="filter-btn active" data-filter="all">All Work</button>
+    <button class="filter-btn" data-filter="custom">Custom</button>
+    <button class="filter-btn" data-filter="fineline">Fine Line</button>
+    <button class="filter-btn" data-filter="japanese">Japanese</button>
+    <button class="filter-btn" data-filter="memorial">Memorial</button>
+    <button class="filter-btn" data-filter="coverup">Cover-Up</button>
+    <button class="filter-btn" data-filter="ash">Artist: Ash</button>
+    <button class="filter-btn" data-filter="rowan">Artist: Rowan</button>
+    <button class="filter-btn" data-filter="morgan">Artist: Morgan</button>
+  </div>
+</div>
+
+<section class="section">
+  <div class="gallery-grid">
+
+    <div class="gallery-item large" data-cat="custom ash">
+      <div class="gi-art p1">XIII</div>
+      <div class="gi-overlay">
+        <span class="gi-label">Custom Work</span>
+        <span class="gi-artist">by Ash</span>
+        <span class="gi-style">Neo-Traditional · Upper Arm</span>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="fineline rowan">
+      <div class="gi-art p2">◎</div>
+      <div class="gi-overlay">
+        <span class="gi-label">Fine Line</span>
+        <span class="gi-artist">by Rowan</span>
+        <span class="gi-style">Botanical · Leaves · Upper Arm</span>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="memorial rowan">
+      <div class="gi-art p3">◈</div>
+      <div class="gi-overlay">
+        <span class="gi-label">Memorial Piece</span>
+        <span class="gi-artist">by Rowan</span>
+        <span class="gi-style">Pet Portrait · Fine Line</span>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="japanese morgan">
+      <div class="gi-art p4">龍</div>
+      <div class="gi-overlay">
+        <span class="gi-label">Japanese Traditional</span>
+        <span class="gi-artist">by Morgan</span>
+        <span class="gi-style">Dragon · Black & Grey · Forearm</span>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="fineline rowan">
+      <div class="gi-art p1">✦</div>
+      <div class="gi-overlay">
+        <span class="gi-label">Fine Line</span>
+        <span class="gi-artist">by Rowan</span>
+        <span class="gi-style">Floral · Wrist</span>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="coverup ash">
+      <div class="gi-art p2">◇</div>
+      <div class="gi-overlay">
+        <span class="gi-label">Cover-Up</span>
+        <span class="gi-artist">by Ash</span>
+        <span class="gi-style">Old tattoo fully concealed · Bicep</span>
+      </div>
+    </div>
+
+    <div class="gallery-item large" data-cat="japanese morgan">
+      <div class="gi-art p3">波</div>
+      <div class="gi-overlay">
+        <span class="gi-label">Japanese</span>
+        <span class="gi-artist">by Morgan (Acid BBQ)</span>
+        <span class="gi-style">Koi Sleeve · Bold Colour</span>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="memorial rowan">
+      <div class="gi-art p4">∞</div>
+      <div class="gi-overlay">
+        <span class="gi-label">Memorial</span>
+        <span class="gi-artist">by Rowan</span>
+        <span class="gi-style">Handwriting · Script · Wrist</span>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="custom ash">
+      <div class="gi-art p1">Ω</div>
+      <div class="gi-overlay">
+        <span class="gi-label">Custom Work</span>
+        <span class="gi-artist">by Ash</span>
+        <span class="gi-style">Black & Grey · Chest</span>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="fineline rowan">
+      <div class="gi-art p2">⊕</div>
+      <div class="gi-overlay">
+        <span class="gi-label">Fine Line</span>
+        <span class="gi-artist">by Rowan</span>
+        <span class="gi-style">Geometric · Minimalist · Ankle</span>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="japanese morgan">
+      <div class="gi-art p3">鬼</div>
+      <div class="gi-overlay">
+        <span class="gi-label">Japanese</span>
+        <span class="gi-artist">by Morgan (Acid BBQ)</span>
+        <span class="gi-style">Oni Mask · Bold Traditional</span>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="custom ash">
+      <div class="gi-art p4">★</div>
+      <div class="gi-overlay">
+        <span class="gi-label">Custom Work</span>
+        <span class="gi-artist">by Ash</span>
+        <span class="gi-style">Neo-Trad · Colour · Shoulder</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Social CTAs -->
+  <div class="social-cta">
+    <div class="sc-card reveal">
+      <span class="eyebrow">See More</span>
+      <h3>Full portfolio<br><em>on Facebook</em></h3>
+      <p>We post work regularly on our Facebook page — the most complete archive of pieces from all three artists.</p>
+      <a href="https://www.facebook.com/societythirteen" target="_blank" class="btn btn-gold">Visit Facebook →</a>
+    </div>
+    <div class="sc-card reveal reveal-d2">
+      <span class="eyebrow">Want a Piece Like This?</span>
+      <h3>Book your<br><em>appointment</em></h3>
+      <p>Tell us the style, subject, and placement — we'll match you with the right artist and get the design process started.</p>
+      <a href="contact.html" class="btn btn-outline-gold">Start Enquiry →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="f-logo">Society <span>XIII</span></span>
+      <p>Nottingham's most reviewed tattoo studio. 213 Mansfield Rd, NG1 3FS.</p>
+    </div>
+    <div class="footer-col"><h4>Studio</h4><ul>
+      <li><a href="artists.html">Artists</a></li><li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li><li><a href="reviews.html">Reviews</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Info</h4><ul>
+      <li><a href="aftercare.html">Aftercare</a></li><li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Book</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Hours</h4>
+      <div class="footer-hrs">
+        <div class="footer-hr"><span class="hd">Tue–Fri</span><span class="ht">From 12pm</span></div>
+        <div class="footer-hr"><span class="hd">Saturday</span><span class="ht">By appt.</span></div>
+        <div class="footer-hr"><span class="hd">Sun–Mon</span><span class="ht">Closed</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Society Thirteen · 213 Mansfield Rd, Nottingham NG1 3FS</p>
+    <div class="footer-tags"><span class="footer-tag">★ 5.0 · 724 Reviews</span></div>
+  </div>
+</footer>
+
+<script>
+const nav = document.getElementById('nav');
+const toggle = document.getElementById('navToggle');
+const menu = document.getElementById('mobileMenu');
+window.addEventListener('scroll', () => nav.classList.toggle('stuck', scrollY > 60));
+toggle.addEventListener('click', () => {
+  toggle.classList.toggle('open'); menu.classList.toggle('open');
+  document.body.style.overflow = menu.classList.contains('open') ? 'hidden' : '';
+});
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  toggle.classList.remove('open'); menu.classList.remove('open');
+  document.body.style.overflow = '';
+}));
+const ro = new IntersectionObserver(e => e.forEach(x => { if(x.isIntersecting) x.target.classList.add('vis'); }), {threshold:.08});
+document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
+
+// Filter
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const f = btn.dataset.filter;
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      const cat = item.dataset.cat || '';
+      item.classList.toggle('hidden', f !== 'all' && !cat.includes(f));
+    });
+  });
+});
+</script>
+</body>
+</html>

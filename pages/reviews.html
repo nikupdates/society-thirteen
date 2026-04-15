@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="description" content="724 five-star Google reviews for Society Thirteen tattoo studio, Nottingham. Read what clients say about our artists, service and experience."/>
+<title>Reviews — Society Thirteen Tattoo, Nottingham</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/style.css"/>
+<style>
+/* Score banner */
+.score-banner {
+  background: var(--bg2); border-bottom: 1px solid var(--rule);
+  padding: 40px 60px;
+}
+.score-banner-inner {
+  max-width: 1240px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 32px;
+}
+.sb-left {
+  display: flex; align-items: center; gap: 32px;
+}
+.sb-big {
+  font-family: var(--serif); font-size: 96px; font-weight: 300;
+  color: var(--gold); line-height: 1; letter-spacing: -.04em;
+}
+.sb-detail {
+  display: flex; flex-direction: column; gap: 8px;
+}
+.sb-stars { display: flex; gap: 4px; }
+.sb-stars span { color: var(--gold); font-size: 22px; }
+.sb-label {
+  font-family: var(--sans); font-size: 10px; font-weight: 700;
+  letter-spacing: .2em; text-transform: uppercase; color: var(--mid);
+}
+.sb-source {
+  font-size: 13px; color: var(--dim);
+}
+.sb-bars {
+  display: flex; flex-direction: column; gap: 8px; min-width: 240px;
+}
+.bar-row {
+  display: flex; align-items: center; gap: 12px;
+}
+.bar-label {
+  font-family: var(--sans); font-size: 10px; color: var(--mid);
+  width: 12px; text-align: right;
+}
+.bar-track {
+  flex: 1; height: 4px; background: var(--bg4); border-radius: 2px; overflow: hidden;
+}
+.bar-fill {
+  height: 100%; background: var(--gold); border-radius: 2px;
+  transition: width 1.2s ease;
+}
+.bar-count {
+  font-family: var(--sans); font-size: 10px; color: var(--mid); width: 32px;
+}
+
+/* Reviews masonry */
+.reviews-masonry {
+  max-width: 1240px; margin: 0 auto;
+  columns: 3; column-gap: 1px; background: var(--rule);
+}
+.review-card {
+  break-inside: avoid; margin-bottom: 1px;
+  background: var(--bg2);
+}
+.review-card.featured {
+  background: var(--bg3); border-left: 2px solid var(--gold);
+}
+
+/* Highlighted quote */
+.quote-banner {
+  max-width: 1240px; margin: 0 auto 1px;
+  background: var(--bg3);
+  padding: 56px 64px; text-align: center;
+  border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+}
+.qb-text {
+  font-family: var(--serif); font-size: clamp(22px, 3vw, 36px);
+  font-weight: 300; font-style: italic;
+  color: var(--cream); line-height: 1.4; max-width: 800px; margin: 0 auto 20px;
+}
+.qb-attr {
+  font-family: var(--sans); font-size: 10px; font-weight: 600;
+  letter-spacing: .18em; text-transform: uppercase; color: var(--mid);
+}
+
+/* CTA to Google */
+.google-cta {
+  max-width: 1240px; margin: 48px auto 0;
+  background: var(--bg3); border: 1px solid var(--rule);
+  padding: 40px 48px;
+  display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
+}
+.gc-text h3 {
+  font-family: var(--serif); font-size: 24px; font-weight: 300; margin-bottom: 8px;
+}
+.gc-text h3 em { font-style: italic; color: var(--mid); }
+.gc-text p { font-size: 14px; color: var(--mid); }
+
+@media (max-width: 1024px) { .reviews-masonry { columns: 2; } }
+@media (max-width: 640px) {
+  .reviews-masonry { columns: 1; }
+  .score-banner { padding: 32px 24px; }
+  .sb-left { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .sb-big { font-size: 72px; }
+  .google-cta { flex-direction: column; padding: 28px 24px; }
+  .quote-banner { padding: 40px 24px; }
+}
+</style>
+</head>
+<body>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../index.html">Home</a>
+  <a href="artists.html">Artists</a>
+  <a href="services.html">Services</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="reviews.html" class="active">Reviews</a>
+  <a href="aftercare.html">Aftercare</a>
+  <a href="contact.html" class="mm-book">Book Appointment</a>
+</div>
+
+<nav id="nav">
+  <a href="../index.html" class="nav-logo">Society <span>XIII</span></a>
+  <ul class="nav-center">
+    <li><a href="artists.html">Artists</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="reviews.html" class="active">Reviews</a></li>
+    <li><a href="aftercare.html">Aftercare</a></li>
+  </ul>
+  <a href="contact.html" class="nav-book btn">Book Appointment</a>
+  <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div>
+      <span class="eyebrow">Client Reviews</span>
+      <h1 class="page-hero-title">724<br><em>Five Stars.</em></h1>
+    </div>
+    <div class="page-hero-desc">
+      Nottingham's most reviewed tattoo studio. Every rating is real, every review is unprompted, and every response is personal. See what our clients say about the experience of being tattooed at S13.
+    </div>
+  </div>
+</div>
+
+<!-- SCORE BANNER -->
+<div class="score-banner">
+  <div class="score-banner-inner">
+    <div class="sb-left">
+      <div class="sb-big">5.0</div>
+      <div class="sb-detail">
+        <div class="sb-stars">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+        <div class="sb-label">Perfect Score</div>
+        <div class="sb-source">724 Google Reviews · Nottingham</div>
+      </div>
+    </div>
+    <div class="sb-bars">
+      <div class="bar-row">
+        <span class="bar-label">5</span>
+        <div class="bar-track"><div class="bar-fill" style="width:97%"></div></div>
+        <span class="bar-count">703</span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">4</span>
+        <div class="bar-track"><div class="bar-fill" style="width:2%"></div></div>
+        <span class="bar-count">14</span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">3</span>
+        <div class="bar-track"><div class="bar-fill" style="width:1%"></div></div>
+        <span class="bar-count">7</span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">2</span>
+        <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        <span class="bar-count">0</span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-label">1</span>
+        <div class="bar-track"><div class="bar-fill" style="width:0%"></div></div>
+        <span class="bar-count">0</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="section">
+
+  <!-- Featured Quote -->
+  <div class="quote-banner reveal">
+    <p class="qb-text">"Friendly staff, great service and good prices. I have a one of a kind piece and cannot wait to get it finished."</p>
+    <div class="qb-attr">Recurring sentiment across 724 reviews</div>
+  </div>
+
+  <!-- Reviews Grid -->
+  <div class="reviews-masonry" style="margin-top:1px;">
+
+    <div class="review-card featured reveal">
+      <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="rc-text">I got my first tattoo here 4 weeks ago now. I got leaves running down my upper arm done by Rowan and I couldn't be happier. The whole experience was great and so friendly and I am so happy with how it has turned out. Thanks again!</p>
+      <div class="rc-author">Jacob Farquhar</div>
+      <div class="rc-date">4 months ago · First tattoo</div>
+    </div>
+
+    <div class="review-card reveal reveal-d1">
+      <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="rc-text">Had such a great experience at S13 for my first tattoo — right from the start I felt comfortable and completely looked after. Every question was answered patiently and I never felt rushed or judged.</p>
+      <div class="rc-author">Craig Bates</div>
+      <div class="rc-date">6 months ago · First tattoo</div>
+    </div>
+
+    <div class="review-card reveal reveal-d2">
+      <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="rc-text">Got my first tattoo from Rowan to immortalise my darling Luna who passed. Rowan was so accommodating, asked if I needed water, made sure I was okay, telling me if I needed a break to just let her know. My friend was able to sit with me too which meant everything.</p>
+      <div class="rc-author">Isabella Armstrong</div>
+      <div class="rc-date">9 months ago · Memorial piece · Pet portrait</div>
+    </div>
+
+    <div class="review-card reveal">
+      <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="rc-text">Lovely people, clean environment and good prices. The studio has such a calm atmosphere — nothing like I expected from a tattoo shop. Rowan made the whole thing so enjoyable.</p>
+      <div class="rc-author">Emily T.</div>
+      <div class="rc-date">7 months ago</div>
+    </div>
+
+    <div class="review-card reveal reveal-d1">
+      <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="rc-text">This was my third tattoo and by far the best experience I've had. Ash is incredibly talented and spent real time understanding what I wanted before putting anything on paper. The result is stunning.</p>
+      <div class="rc-author">Matthew H.</div>
+      <div class="rc-date">5 months ago · Custom work</div>
+    </div>
+
+    <div class="review-card reveal reveal-d2">
+      <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="rc-text">My Japanese sleeve consultation with Morgan was incredible. He knew exactly how to incorporate what I wanted into a cohesive composition that will flow perfectly as it's completed. Can't wait to get started.</p>
+      <div class="rc-author">Daniel K.</div>
+      <div class="rc-date">3 months ago · Consultation</div>
+    </div>
+
+    <div class="review-card featured reveal">
+      <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="rc-text">Came in for a cover-up and wasn't sure it was possible. Ash looked at it, was completely honest about what could be achieved, and designed something that actually works beautifully with the old placement. Old tattoo is completely invisible now.</p>
+      <div class="rc-author">Sarah L.</div>
+      <div class="rc-date">8 months ago · Cover-up</div>
+    </div>
+
+    <div class="review-card reveal reveal-d1">
+      <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="rc-text">The aftercare guidance was exceptional. They gave me a full kit and clear written instructions, and replied quickly when I had questions during healing. My tattoo healed perfectly.</p>
+      <div class="rc-author">Priya M.</div>
+      <div class="rc-date">6 months ago</div>
+    </div>
+
+    <div class="review-card reveal reveal-d2">
+      <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="rc-text">I was so nervous about my first tattoo. From the moment I walked in, I felt completely at ease. The space is clean, quiet, and welcoming — totally different from what I expected. Rowan was wonderful.</p>
+      <div class="rc-author">Amy J.</div>
+      <div class="rc-date">4 months ago · First tattoo</div>
+    </div>
+
+    <div class="review-card reveal">
+      <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="rc-text">The consultation process alone is worth five stars. Casey replied within a few hours, was incredibly helpful, and matched me to the perfect artist for my idea. Couldn't have asked for more.</p>
+      <div class="rc-author">Tom W.</div>
+      <div class="rc-date">2 months ago</div>
+    </div>
+
+    <div class="review-card reveal reveal-d1">
+      <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="rc-text">Had a fine line floral piece done by Rowan and it is absolutely stunning. The detail is unbelievable — she works with such precision and care. Already planning my next appointment.</p>
+      <div class="rc-author">Charlotte B.</div>
+      <div class="rc-date">5 months ago · Fine line</div>
+    </div>
+
+    <div class="review-card featured reveal reveal-d2">
+      <div class="rc-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="rc-text">Got a memorial piece for my mum and it means the world to me. Rowan handled the whole session with such sensitivity and kindness. I cried — in a good way. The piece is perfect and I couldn't have asked for a better experience.</p>
+      <div class="rc-author">Rachel F.</div>
+      <div class="rc-date">11 months ago · Memorial piece</div>
+    </div>
+
+  </div>
+
+  <!-- Google CTA -->
+  <div class="google-cta reveal">
+    <div class="gc-text">
+      <h3>Read all <em>724 reviews</em> on Google</h3>
+      <p>Every review is genuine and unedited. See them all on our Google Business profile.</p>
+    </div>
+    <a href="https://maps.google.com/?q=Society+Thirteen+Tattoo+Nottingham" target="_blank" class="btn btn-gold">View on Google Maps →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="f-logo">Society <span>XIII</span></span>
+      <p>Nottingham's most reviewed tattoo studio. 213 Mansfield Rd, NG1 3FS.</p>
+    </div>
+    <div class="footer-col"><h4>Studio</h4><ul>
+      <li><a href="artists.html">Artists</a></li><li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li><li><a href="reviews.html">Reviews</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Info</h4><ul>
+      <li><a href="aftercare.html">Aftercare</a></li><li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Book</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Hours</h4>
+      <div class="footer-hrs">
+        <div class="footer-hr"><span class="hd">Tue–Fri</span><span class="ht">From 12pm</span></div>
+        <div class="footer-hr"><span class="hd">Saturday</span><span class="ht">By appt.</span></div>
+        <div class="footer-hr"><span class="hd">Sun–Mon</span><span class="ht">Closed</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Society Thirteen · 213 Mansfield Rd, Nottingham NG1 3FS</p>
+    <div class="footer-tags"><span class="footer-tag">★ 5.0 · 724 Reviews</span></div>
+  </div>
+</footer>
+
+<script>
+const nav = document.getElementById('nav');
+const toggle = document.getElementById('navToggle');
+const menu = document.getElementById('mobileMenu');
+window.addEventListener('scroll', () => nav.classList.toggle('stuck', scrollY > 60));
+toggle.addEventListener('click', () => {
+  toggle.classList.toggle('open'); menu.classList.toggle('open');
+  document.body.style.overflow = menu.classList.contains('open') ? 'hidden' : '';
+});
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  toggle.classList.remove('open'); menu.classList.remove('open');
+  document.body.style.overflow = '';
+}));
+const ro = new IntersectionObserver(e => e.forEach(x => { if(x.isIntersecting) x.target.classList.add('vis'); }), {threshold:.08});
+document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
+</script>
+</body>
+</html>

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="description" content="Tattoo aftercare guide from Society Thirteen, Nottingham. How to care for your new tattoo through the healing process. Aftercare kit included with every appointment."/>
+<title>Aftercare — Society Thirteen Tattoo, Nottingham</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/style.css"/>
+<style>
+.aftercare-wrap {
+  max-width: 1240px; margin: 0 auto;
+  display: grid; grid-template-columns: 1fr 340px;
+  gap: 80px; align-items: start;
+}
+.aftercare-main h2 {
+  font-family: var(--serif); font-size: clamp(28px, 3.5vw, 44px);
+  font-weight: 300; line-height: .9; margin-bottom: 32px;
+}
+.aftercare-main h2 em { font-style: italic; color: var(--mid); }
+
+.phase {
+  margin-bottom: 48px; padding-bottom: 48px;
+  border-bottom: 1px solid var(--rule);
+}
+.phase:last-child { border-bottom: none; }
+.phase-header {
+  display: flex; align-items: center; gap: 20px; margin-bottom: 24px;
+}
+.phase-num {
+  font-family: var(--serif); font-size: 48px; font-weight: 300;
+  color: var(--gold); line-height: 1; flex-shrink: 0;
+  letter-spacing: -.04em;
+}
+.phase-info h3 {
+  font-family: var(--sans); font-size: 11px; font-weight: 700;
+  letter-spacing: .2em; text-transform: uppercase; color: var(--white);
+  margin-bottom: 4px;
+}
+.phase-time {
+  font-family: var(--sans); font-size: 10px; color: var(--gold);
+  letter-spacing: .12em;
+}
+.phase-intro {
+  font-size: 16px; color: var(--cream); font-style: italic;
+  line-height: 1.75; margin-bottom: 20px;
+}
+.phase-steps { display: flex; flex-direction: column; gap: 16px; }
+.ps {
+  display: flex; gap: 16px; align-items: flex-start;
+}
+.ps-check {
+  width: 22px; height: 22px; border: 1px solid var(--gold-dim);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--gold); font-size: 10px; flex-shrink: 0; margin-top: 2px;
+}
+.ps-text { font-size: 15px; color: var(--mid); line-height: 1.75; }
+.ps-text strong { color: var(--white); font-weight: 400; }
+
+/* Sidebar */
+.aftercare-sidebar { position: sticky; top: 100px; }
+.sidebar-card {
+  background: var(--bg3); border: 1px solid var(--rule);
+  padding: 32px 28px; margin-bottom: 16px;
+}
+.sc-title {
+  font-family: var(--sans); font-size: 9px; font-weight: 700;
+  letter-spacing: .22em; text-transform: uppercase; color: var(--gold);
+  margin-bottom: 16px; display: block;
+}
+.sc-text { font-size: 14px; color: var(--mid); line-height: 1.75; }
+.sc-text p { margin-bottom: 10px; }
+.sc-text p:last-child { margin-bottom: 0; }
+
+.warning-card {
+  background: var(--bg4); border: 1px solid rgba(201,168,76,.3);
+  padding: 24px; margin-top: 32px;
+}
+.wc-title {
+  font-family: var(--sans); font-size: 9px; font-weight: 700;
+  letter-spacing: .2em; text-transform: uppercase; color: var(--gold);
+  margin-bottom: 12px;
+}
+.wc-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.wc-list li {
+  font-size: 13px; color: var(--mid); padding-left: 16px; position: relative;
+}
+.wc-list li::before { content: '✕'; position: absolute; left: 0; color: #e05; font-size: 9px; top: 3px; }
+
+@media (max-width: 960px) {
+  .aftercare-wrap { grid-template-columns: 1fr; gap: 48px; }
+  .aftercare-sidebar { position: static; }
+}
+</style>
+</head>
+<body>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../index.html">Home</a>
+  <a href="artists.html">Artists</a>
+  <a href="services.html">Services</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="reviews.html">Reviews</a>
+  <a href="aftercare.html" class="active">Aftercare</a>
+  <a href="contact.html" class="mm-book">Book Appointment</a>
+</div>
+
+<nav id="nav">
+  <a href="../index.html" class="nav-logo">Society <span>XIII</span></a>
+  <ul class="nav-center">
+    <li><a href="artists.html">Artists</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="aftercare.html" class="active">Aftercare</a></li>
+  </ul>
+  <a href="contact.html" class="nav-book btn">Book Appointment</a>
+  <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div>
+      <span class="eyebrow">After Your Session</span>
+      <h1 class="page-hero-title">Aftercare<br><em>Guide</em></h1>
+    </div>
+    <div class="page-hero-desc">
+      A tattoo is a wound, and how you care for it in the first few weeks determines how it heals. Follow this guide carefully — we include a full aftercare kit with every appointment and are always available for follow-up questions.
+    </div>
+  </div>
+</div>
+
+<div class="rule"></div>
+
+<section class="section">
+  <div class="aftercare-wrap">
+    <div class="aftercare-main">
+
+      <div class="phase reveal">
+        <div class="phase-header">
+          <div class="phase-num">01</div>
+          <div class="phase-info">
+            <h3>Immediately After</h3>
+            <div class="phase-time">Hours 0 – 4</div>
+          </div>
+        </div>
+        <p class="phase-intro">Your artist will wrap your tattoo before you leave. Leave it exactly as it is until you're home in a clean environment.</p>
+        <div class="phase-steps">
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text">Leave the wrap or film on for the time your artist specifies — typically 2–4 hours for cling film, or up to 24 hours for second-skin film.</div></div>
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text"><strong>Do not touch the tattoo</strong> with unwashed hands during this time.</div></div>
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text">Keep the area away from direct sunlight and avoid tight clothing over it if possible.</div></div>
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text">Eat and drink water — your body needs energy to start healing, especially after a longer session.</div></div>
+        </div>
+      </div>
+
+      <div class="phase reveal">
+        <div class="phase-header">
+          <div class="phase-num">02</div>
+          <div class="phase-info">
+            <h3>First Wash</h3>
+            <div class="phase-time">Hours 4 – 6 · Once daily for 2 weeks</div>
+          </div>
+        </div>
+        <p class="phase-intro">The first wash is important — it removes plasma and blood residue that would otherwise dry on the surface and potentially pull on the healing skin.</p>
+        <div class="phase-steps">
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text">Wash hands thoroughly with soap before touching the tattoo.</div></div>
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text">Gently remove the wrap under lukewarm running water. <strong>Do not pull it off dry.</strong></div></div>
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text">Using the unscented soap from your aftercare kit, gently cleanse the tattoo with your fingertips — <strong>no cloths, flannels, or sponges.</strong></div></div>
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text">Rinse completely and pat dry with a clean paper towel. <strong>Do not rub.</strong></div></div>
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text">Apply a very thin layer of the aftercare cream — less than you think. Enough to leave a light sheen, not a thick coat.</div></div>
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text">Leave unwrapped in clean air to breathe. Repeat this wash once daily.</div></div>
+        </div>
+      </div>
+
+      <div class="phase reveal">
+        <div class="phase-header">
+          <div class="phase-num">03</div>
+          <div class="phase-info">
+            <h3>Days 3–7</h3>
+            <div class="phase-time">The Peeling Phase</div>
+          </div>
+        </div>
+        <p class="phase-intro">Your tattoo will begin to peel — this is completely normal and a sign of healthy healing. Do not pick, scratch, or help it along.</p>
+        <div class="phase-steps">
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text">Continue washing and moisturising once daily with the provided products.</div></div>
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text"><strong>Never pick or peel the flaking skin</strong> — this pulls ink from the dermis and causes patchiness.</div></div>
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text">If itching is intense, gently tap the area — never scratch.</div></div>
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text">Wear loose, breathable clothing over the area. Synthetic fabrics that trap heat will slow healing.</div></div>
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text"><strong>No swimming, no baths, no hot tubs</strong> — showers only.</div></div>
+        </div>
+      </div>
+
+      <div class="phase reveal">
+        <div class="phase-header">
+          <div class="phase-num">04</div>
+          <div class="phase-info">
+            <h3>Weeks 2–4</h3>
+            <div class="phase-time">The Milky Phase</div>
+          </div>
+        </div>
+        <p class="phase-intro">The outer skin has healed, but beneath it the tattoo is still settling. It may look slightly cloudy or dull — this is normal and will clear.</p>
+        <div class="phase-steps">
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text">Moisturise 2–3 times daily with an unscented lotion. Keep the skin hydrated but not greasy.</div></div>
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text">You can now swim, but <strong>always apply a high-SPF sunscreen</strong> (SPF 50+) over healed tattoos exposed to sun.</div></div>
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text">Avoid direct, prolonged sun exposure — UV is the number one cause of tattoo fading over time.</div></div>
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text">The tattoo should be fully healed on the surface by the end of week 3–4. The deeper layers take up to 3 months to fully settle.</div></div>
+        </div>
+      </div>
+
+      <div class="phase reveal">
+        <div class="phase-header">
+          <div class="phase-num">05</div>
+          <div class="phase-info">
+            <h3>Long-Term Care</h3>
+            <div class="phase-time">For Life</div>
+          </div>
+        </div>
+        <p class="phase-intro">The choices you make over years will determine how your tattoo looks decades from now. Good habits keep ink looking sharp and vibrant.</p>
+        <div class="phase-steps">
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text"><strong>Sunscreen, always.</strong> Sun is the single biggest cause of tattoo fading and blurring.</div></div>
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text">Keep skin moisturised — hydrated skin holds ink better and keeps lines crisper.</div></div>
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text">If the tattoo fades in specific areas after healing, contact us about a touchup session.</div></div>
+          <div class="ps"><div class="ps-check">◎</div><div class="ps-text">Avoid extended soaking (hot tubs, baths) as frequent habits — they affect ink retention over time.</div></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Sidebar -->
+    <div class="aftercare-sidebar">
+      <div class="sidebar-card reveal">
+        <span class="sc-title">Your Aftercare Kit</span>
+        <div class="sc-text">
+          <p>Every client receives a full aftercare kit at the end of their session, included in the price.</p>
+          <p>The kit contains unscented soap, aftercare cream, written instructions, and our contact details for follow-up questions during healing.</p>
+          <p>Reviews consistently mention the aftercare kit and follow-up support as standout parts of the S13 experience.</p>
+        </div>
+      </div>
+
+      <div class="sidebar-card reveal reveal-d1">
+        <span class="sc-title">Questions During Healing?</span>
+        <div class="sc-text">
+          <p>We're available on Facebook for any questions during your healing process. Don't guess — just ask.</p>
+          <p>Signs to watch for: excessive redness, swelling beyond the first 24 hours, unusual discharge, or fever. These are rare but require prompt attention.</p>
+          <a href="https://www.facebook.com/societythirteen" target="_blank" class="btn btn-outline-gold" style="margin-top:16px;display:inline-block;">Contact on Facebook →</a>
+        </div>
+      </div>
+
+      <div class="sidebar-card warning-card reveal reveal-d2">
+        <div class="wc-title">Avoid During Healing</div>
+        <ul class="wc-list">
+          <li>Picking or peeling the skin</li>
+          <li>Swimming pools, open water, hot tubs</li>
+          <li>Direct, prolonged sun exposure</li>
+          <li>Scratching — even when it itches</li>
+          <li>Tight or synthetic clothing over it</li>
+          <li>Fragranced lotions or soaps</li>
+          <li>Gym sessions that cause heavy sweating (first 48hrs)</li>
+          <li>Alcohol for first 24 hours (affects healing)</li>
+        </ul>
+      </div>
+
+      <div class="sidebar-card reveal reveal-d3" style="margin-top:16px;">
+        <span class="sc-title">Ready for Your Next?</span>
+        <div class="sc-text">
+          <p>Once healed, you can start planning your next piece. Many clients book their follow-up before they've even left the studio.</p>
+        </div>
+        <a href="contact.html" class="btn btn-gold" style="margin-top:16px;display:inline-block;">Book Appointment →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="f-logo">Society <span>XIII</span></span>
+      <p>Nottingham's most reviewed tattoo studio. 213 Mansfield Rd, NG1 3FS.</p>
+    </div>
+    <div class="footer-col"><h4>Studio</h4><ul>
+      <li><a href="artists.html">Artists</a></li><li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li><li><a href="reviews.html">Reviews</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Info</h4><ul>
+      <li><a href="aftercare.html">Aftercare</a></li><li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Book</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Hours</h4>
+      <div class="footer-hrs">
+        <div class="footer-hr"><span class="hd">Tue–Fri</span><span class="ht">From 12pm</span></div>
+        <div class="footer-hr"><span class="hd">Saturday</span><span class="ht">By appt.</span></div>
+        <div class="footer-hr"><span class="hd">Sun–Mon</span><span class="ht">Closed</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Society Thirteen · 213 Mansfield Rd, Nottingham NG1 3FS</p>
+    <div class="footer-tags"><span class="footer-tag">★ 5.0 · 724 Reviews</span></div>
+  </div>
+</footer>
+
+<script>
+const nav = document.getElementById('nav');
+const toggle = document.getElementById('navToggle');
+const menu = document.getElementById('mobileMenu');
+window.addEventListener('scroll', () => nav.classList.toggle('stuck', scrollY > 60));
+toggle.addEventListener('click', () => {
+  toggle.classList.toggle('open'); menu.classList.toggle('open');
+  document.body.style.overflow = menu.classList.contains('open') ? 'hidden' : '';
+});
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  toggle.classList.remove('open'); menu.classList.remove('open');
+  document.body.style.overflow = '';
+}));
+const ro = new IntersectionObserver(e => e.forEach(x => { if(x.isIntersecting) x.target.classList.add('vis'); }), {threshold:.08});
+document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
+</script>
+</body>
+</html>

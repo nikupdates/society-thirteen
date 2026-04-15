@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="description" content="Tattoo services at Society Thirteen Nottingham — custom tattoos, fine line, Japanese, cover-ups, memorial pieces and more. Appointment only."/>
+<title>Services — Society Thirteen Tattoo, Nottingham</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/style.css"/>
+<style>
+.services-full {
+  max-width: 1240px; margin: 0 auto;
+}
+.service-full-card {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 0;
+  background: var(--rule); margin-bottom: 1px;
+}
+.service-full-card:last-child { margin-bottom: 0; }
+.sfc-left {
+  padding: 64px 56px; background: var(--bg2);
+  display: flex; flex-direction: column; justify-content: space-between;
+}
+.sfc-right {
+  padding: 64px 56px; background: var(--bg3);
+  border-left: 1px solid var(--rule);
+}
+.sfc-num {
+  font-family: var(--serif); font-size: 80px; font-weight: 300;
+  color: rgba(201,168,76,.08); line-height: 1; margin-bottom: 24px;
+  letter-spacing: -.04em;
+}
+.sfc-title {
+  font-family: var(--serif); font-size: clamp(28px, 3.5vw, 44px);
+  font-weight: 300; line-height: .9; margin-bottom: 20px;
+}
+.sfc-title em { font-style: italic; color: var(--mid); }
+.sfc-desc {
+  font-size: 15px; color: var(--mid); line-height: 1.85; margin-bottom: 32px;
+}
+.sfc-desc p { margin-bottom: 12px; }
+.sfc-desc p:first-child { font-size: 17px; color: var(--cream); font-style: italic; }
+
+.sfc-detail-label {
+  font-family: var(--sans); font-size: 9px; font-weight: 700;
+  letter-spacing: .22em; text-transform: uppercase; color: var(--gold);
+  margin-bottom: 12px; display: block;
+}
+.sfc-list {
+  list-style: none; display: flex; flex-direction: column; gap: 10px;
+}
+.sfc-list li {
+  font-size: 14px; color: var(--mid); line-height: 1.6;
+  padding-left: 20px; position: relative;
+}
+.sfc-list li::before {
+  content: '◎'; position: absolute; left: 0;
+  color: var(--gold); font-size: 9px; top: 3px;
+}
+
+.sfc-artists {
+  margin-top: 40px;
+}
+.sfc-artist-row {
+  display: flex; align-items: center; gap: 12px;
+  padding: 14px 0; border-bottom: 1px solid var(--rule);
+}
+.sfc-artist-row:last-child { border-bottom: none; }
+.sfc-artist-icon {
+  width: 36px; height: 36px; border: 1px solid var(--gold-dim);
+  background: var(--bg4); display: flex; align-items: center; justify-content: center;
+  font-family: var(--serif); font-size: 16px; font-weight: 300; color: var(--gold);
+}
+.sfc-artist-name {
+  font-family: var(--sans); font-size: 10px; font-weight: 700;
+  letter-spacing: .16em; text-transform: uppercase; color: var(--white);
+}
+.sfc-artist-spec { font-size: 12px; color: var(--mid); }
+
+/* Pricing note */
+.pricing-note {
+  max-width: 1240px; margin: 48px auto 0;
+  background: var(--bg3); border: 1px solid var(--rule);
+  padding: 32px 40px;
+  display: flex; gap: 24px; align-items: flex-start;
+}
+.pn-icon { font-size: 20px; color: var(--gold); flex-shrink: 0; margin-top: 2px; }
+.pn-content h3 {
+  font-family: var(--sans); font-size: 10px; font-weight: 700;
+  letter-spacing: .18em; text-transform: uppercase;
+  color: var(--white); margin-bottom: 8px;
+}
+.pn-content p { font-size: 14px; color: var(--mid); line-height: 1.75; }
+.pn-content p strong { color: var(--white); font-weight: 400; }
+
+@media (max-width: 900px) {
+  .service-full-card { grid-template-columns: 1fr; }
+  .sfc-right { border-left: none; border-top: 1px solid var(--rule); }
+  .sfc-left, .sfc-right { padding: 40px 24px; }
+  .pricing-note { flex-direction: column; padding: 24px; }
+}
+</style>
+</head>
+<body>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../index.html">Home</a>
+  <a href="artists.html">Artists</a>
+  <a href="services.html" class="active">Services</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="reviews.html">Reviews</a>
+  <a href="aftercare.html">Aftercare</a>
+  <a href="contact.html" class="mm-book">Book Appointment</a>
+</div>
+
+<nav id="nav">
+  <a href="../index.html" class="nav-logo">Society <span>XIII</span></a>
+  <ul class="nav-center">
+    <li><a href="artists.html">Artists</a></li>
+    <li><a href="services.html" class="active">Services</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="aftercare.html">Aftercare</a></li>
+  </ul>
+  <a href="contact.html" class="nav-book btn">Book Appointment</a>
+  <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div>
+      <span class="eyebrow">What We Offer</span>
+      <h1 class="page-hero-title">Our<br><em>Services</em></h1>
+    </div>
+    <div class="page-hero-desc">
+      Every service we offer is appointment-based and completely personalised. No flash sheets, no conveyor belt. Just custom work made specifically for you, by artists who care.
+    </div>
+  </div>
+</div>
+
+<div class="rule"></div>
+
+<section class="section">
+  <div class="services-full">
+
+    <!-- 01 Custom Tattoo -->
+    <div class="service-full-card reveal">
+      <div class="sfc-left">
+        <div>
+          <div class="sfc-num">01</div>
+          <h2 class="sfc-title">Custom <em>Tattoo</em></h2>
+          <div class="sfc-desc">
+            <p>The foundation of everything we do — a tattoo designed from scratch, specifically for you.</p>
+            <p>You bring the idea (as vague or detailed as you like), and we work with you to develop it into something truly personal. We consider your skin tone, placement, how it will age, and how it fits with anything else you might have or plan to get.</p>
+            <p>This is how all great tattoos start — with a conversation, not a catalogue.</p>
+          </div>
+          <a href="contact.html" class="btn btn-gold">Book a Custom →</a>
+        </div>
+        <div class="sfc-artists" style="margin-top:40px;">
+          <span class="sfc-detail-label">Available With</span>
+          <div class="sfc-artist-row">
+            <div class="sfc-artist-icon">A</div>
+            <div><div class="sfc-artist-name">Ash</div><div class="sfc-artist-spec">Versatile styles · Large scale</div></div>
+          </div>
+          <div class="sfc-artist-row">
+            <div class="sfc-artist-icon">R</div>
+            <div><div class="sfc-artist-name">Rowan</div><div class="sfc-artist-spec">Delicate work · Botanicals</div></div>
+          </div>
+          <div class="sfc-artist-row">
+            <div class="sfc-artist-icon">M</div>
+            <div><div class="sfc-artist-name">Morgan</div><div class="sfc-artist-spec">Bold colour · Japanese influence</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="sfc-right">
+        <span class="sfc-detail-label">What to Expect</span>
+        <ul class="sfc-list">
+          <li>Initial enquiry — tell us your idea, placement, and size</li>
+          <li>Design consultation with your chosen artist</li>
+          <li>Custom design prepared ahead of your appointment</li>
+          <li>Review and adjustments before we begin</li>
+          <li>Tattoo session — breaks taken as needed</li>
+          <li>Full aftercare kit and written guidance provided</li>
+          <li>Follow-up support throughout healing</li>
+        </ul>
+        <div style="margin-top:40px;">
+          <span class="sfc-detail-label">Good For</span>
+          <ul class="sfc-list">
+            <li>First tattoos and experienced collectors alike</li>
+            <li>Sentimental, personal, or meaningful pieces</li>
+            <li>Unique designs with no off-the-shelf equivalents</li>
+            <li>Complex compositions with multiple elements</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- 02 Fine Line -->
+    <div class="service-full-card reveal">
+      <div class="sfc-left">
+        <div>
+          <div class="sfc-num">02</div>
+          <h2 class="sfc-title">Fine <em>Line</em></h2>
+          <div class="sfc-desc">
+            <p>Precise, delicate linework requiring exceptional technical skill and a steady hand.</p>
+            <p>Fine line tattooing produces beautifully intricate results — thin, clean lines, subtle shading, and a refined aesthetic that has grown enormously in popularity. Rowan is our resident specialist, with a portfolio of florals, portraits, and minimalist pieces that speak for themselves.</p>
+          </div>
+          <a href="contact.html" class="btn btn-gold">Book Fine Line →</a>
+        </div>
+        <div class="sfc-artists" style="margin-top:40px;">
+          <span class="sfc-detail-label">Specialist</span>
+          <div class="sfc-artist-row">
+            <div class="sfc-artist-icon">R</div>
+            <div><div class="sfc-artist-name">Rowan</div><div class="sfc-artist-spec">Fine line specialist</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="sfc-right">
+        <span class="sfc-detail-label">Fine Line Styles</span>
+        <ul class="sfc-list">
+          <li>Botanical and floral compositions</li>
+          <li>Portrait and pet portraits</li>
+          <li>Minimalist symbols and geometric designs</li>
+          <li>Script and handwriting tattoos</li>
+          <li>Micro-realism and illustrative detail</li>
+        </ul>
+        <div style="margin-top:40px;">
+          <span class="sfc-detail-label">Important Notes</span>
+          <ul class="sfc-list">
+            <li>Fine line work is more placement-sensitive — we'll advise on the best location for longevity</li>
+            <li>Aftercare is especially important — sun exposure and picking affect fine line work more</li>
+            <li>Touchups may be needed after healing for very delicate lines</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- 03 Japanese -->
+    <div class="service-full-card reveal">
+      <div class="sfc-left">
+        <div>
+          <div class="sfc-num">03</div>
+          <h2 class="sfc-title">Japanese &amp; <em>Traditional</em></h2>
+          <div class="sfc-desc">
+            <p>Bold, rich, culturally rooted tattooing with a timeless visual language.</p>
+            <p>Morgan brings deep knowledge of Japanese irezumi traditions — koi, dragons, waves, chrysanthemums, tigers — and applies that understanding to both classically composed work and more contemporary interpretations. These tattoos are designed to age beautifully over decades.</p>
+          </div>
+          <a href="contact.html" class="btn btn-gold">Book Japanese Style →</a>
+        </div>
+        <div class="sfc-artists" style="margin-top:40px;">
+          <span class="sfc-detail-label">Specialist</span>
+          <div class="sfc-artist-row">
+            <div class="sfc-artist-icon">M</div>
+            <div><div class="sfc-artist-name">Morgan (Acid BBQ)</div><div class="sfc-artist-spec">Japanese & traditional specialist</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="sfc-right">
+        <span class="sfc-detail-label">Popular Subjects</span>
+        <ul class="sfc-list">
+          <li>Koi carp — perseverance and good fortune</li>
+          <li>Dragons — strength, wisdom, and protection</li>
+          <li>Oni masks — protective spirits</li>
+          <li>Chrysanthemum, lotus, and peony flowers</li>
+          <li>Tigers and snakes in traditional compositions</li>
+          <li>Waves, clouds, and wind bars as background elements</li>
+          <li>Sleeve and full-back planning available</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 04 Cover-Up -->
+    <div class="service-full-card reveal">
+      <div class="sfc-left">
+        <div>
+          <div class="sfc-num">04</div>
+          <h2 class="sfc-title">Cover-Up &amp; <em>Rework</em></h2>
+          <div class="sfc-desc">
+            <p>We're honest about what can be done — and skilled at making the impossible look effortless.</p>
+            <p>Cover-up work requires a different kind of thinking. We assess the existing tattoo, consider its darkness, saturation, and placement, and then design something new that works with — not just over — what's already there. Not all tattoos can be fully covered in one session, and we'll always tell you the truth.</p>
+          </div>
+          <a href="contact.html" class="btn btn-gold">Enquire About Cover-Up →</a>
+        </div>
+        <div class="sfc-artists" style="margin-top:40px;">
+          <span class="sfc-detail-label">Available With</span>
+          <div class="sfc-artist-row">
+            <div class="sfc-artist-icon">A</div>
+            <div><div class="sfc-artist-name">Ash</div><div class="sfc-artist-spec">Complex cover-up specialist</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="sfc-right">
+        <span class="sfc-detail-label">How We Assess</span>
+        <ul class="sfc-list">
+          <li>Age and fading of the existing tattoo (older = easier)</li>
+          <li>Ink saturation and darkness</li>
+          <li>Size of original vs desired new design</li>
+          <li>Placement and skin condition</li>
+          <li>Whether laser fading would improve options</li>
+        </ul>
+        <div style="margin-top:36px;">
+          <span class="sfc-detail-label">Rework vs Cover-Up</span>
+          <ul class="sfc-list">
+            <li>Rework — enhancing or updating an existing piece you still like</li>
+            <li>Cover-up — concealing an existing tattoo entirely beneath new work</li>
+            <li>Both require a consultation — send a clear photo when enquiring</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- 05 Memorial -->
+    <div class="service-full-card reveal">
+      <div class="sfc-left">
+        <div>
+          <div class="sfc-num">05</div>
+          <h2 class="sfc-title">Memorial <em>Pieces</em></h2>
+          <div class="sfc-desc">
+            <p>A permanent tribute for the ones you love — human or animal.</p>
+            <p>Rowan's sensitivity and skill make her our natural choice for memorial work. She understands the emotional weight of these sessions and creates an environment where you can grieve, remember, and celebrate without feeling rushed or self-conscious. Many of our most meaningful reviews are about memorial pieces.</p>
+          </div>
+          <a href="contact.html" class="btn btn-gold">Book Memorial Piece →</a>
+        </div>
+        <div class="sfc-artists" style="margin-top:40px;">
+          <span class="sfc-detail-label">Specialist</span>
+          <div class="sfc-artist-row">
+            <div class="sfc-artist-icon">R</div>
+            <div><div class="sfc-artist-name">Rowan</div><div class="sfc-artist-spec">Memorial & portrait specialist</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="sfc-right">
+        <span class="sfc-detail-label">What We Can Create</span>
+        <ul class="sfc-list">
+          <li>Pet portraits — dogs, cats, and other beloved animals</li>
+          <li>Botanical tributes — favourite flowers or plants</li>
+          <li>Handwriting replicas from cards or letters</li>
+          <li>Symbolic pieces tied to the person or pet</li>
+          <li>Dates, names, and short meaningful quotes</li>
+          <li>Paw prints, nose prints, and impression replicas</li>
+        </ul>
+        <div style="margin-top:36px; padding:20px; background:var(--bg4); border-left:2px solid var(--gold);">
+          <p style="font-size:13px;color:var(--mid);font-style:italic;line-height:1.8;">"Rowan was so accommodating — she asked if I needed water, made sure I was okay, telling me if I needed a break to just let her know." — Isabella A., 9 months ago</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 06 Consultation -->
+    <div class="service-full-card reveal">
+      <div class="sfc-left">
+        <div>
+          <div class="sfc-num">06</div>
+          <h2 class="sfc-title">Consultation <em>Only</em></h2>
+          <div class="sfc-desc">
+            <p>Not sure yet? That's completely fine. Come in and have a conversation.</p>
+            <p>A no-pressure consultation lets you meet the team, see the space, discuss your ideas, and get expert advice on what's possible — without committing to anything. Many of our best pieces started with someone who wasn't quite sure what they wanted.</p>
+          </div>
+          <a href="contact.html" class="btn btn-gold">Book Consultation →</a>
+        </div>
+      </div>
+      <div class="sfc-right">
+        <span class="sfc-detail-label">In a Consultation We Cover</span>
+        <ul class="sfc-list">
+          <li>Your idea — even if it's rough or unformed</li>
+          <li>Style options and which artist would suit your vision</li>
+          <li>Placement recommendations for your body type and lifestyle</li>
+          <li>Sizing — what works at what scale</li>
+          <li>Realistic expectations around healing and aftercare</li>
+          <li>Honest feedback on feasibility and alternatives</li>
+          <li>Pricing guidance — no surprises later</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Pricing Note -->
+  <div class="pricing-note reveal">
+    <div class="pn-icon">◎</div>
+    <div class="pn-content">
+      <h3>A Note on Pricing</h3>
+      <p>We don't publish fixed price lists because every tattoo is different — size, complexity, placement, and time all affect the final cost. <strong>We're always upfront about pricing during your consultation, and there are no hidden charges.</strong> A deposit is required to secure your booking date and is deducted from your final balance. Reviews consistently mention our <strong>fair and transparent pricing</strong>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="f-logo">Society <span>XIII</span></span>
+      <p>Nottingham's most reviewed tattoo studio. Custom work, fine line, Japanese and cover-ups at 213 Mansfield Rd.</p>
+    </div>
+    <div class="footer-col"><h4>Studio</h4><ul>
+      <li><a href="artists.html">Our Artists</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Info</h4><ul>
+      <li><a href="aftercare.html">Aftercare</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Book</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Hours</h4>
+      <div class="footer-hrs">
+        <div class="footer-hr"><span class="hd">Tue–Fri</span><span class="ht">From 12pm</span></div>
+        <div class="footer-hr"><span class="hd">Saturday</span><span class="ht">By appt.</span></div>
+        <div class="footer-hr"><span class="hd">Sun–Mon</span><span class="ht">Closed</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Society Thirteen · 213 Mansfield Rd, Nottingham NG1 3FS</p>
+    <div class="footer-tags"><span class="footer-tag">★ 5.0 · 724 Reviews</span><span class="footer-tag">Appointment Only</span></div>
+  </div>
+</footer>
+
+<script>
+const nav = document.getElementById('nav');
+const toggle = document.getElementById('navToggle');
+const menu = document.getElementById('mobileMenu');
+window.addEventListener('scroll', () => nav.classList.toggle('stuck', scrollY > 60));
+toggle.addEventListener('click', () => {
+  toggle.classList.toggle('open'); menu.classList.toggle('open');
+  document.body.style.overflow = menu.classList.contains('open') ? 'hidden' : '';
+});
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  toggle.classList.remove('open'); menu.classList.remove('open');
+  document.body.style.overflow = '';
+}));
+const ro = new IntersectionObserver(e => e.forEach(x => { if(x.isIntersecting) x.target.classList.add('vis'); }), {threshold:.08});
+document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
+</script>
+</body>
+</html>
