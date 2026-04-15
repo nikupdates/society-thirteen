@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="description" content="Society Thirteen — Nottingham's most reviewed tattoo studio. Custom tattoos, fine line, Japanese, cover-ups. 5.0 stars, 724 reviews. 213 Mansfield Rd, Nottingham."/>
+<title>Society Thirteen — Tattoo Studio, Nottingham</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:    #0C0C0C;
+  --bg2:   #131313;
+  --bg3:   #1A1A1A;
+  --white: #F2F0EC;
+  --mid:   #888882;
+  --dim:   #444440;
+  --rule:  rgba(242,240,236,0.08);
+  --green: #4ADE80;
+  --green2:#22C55E;
+}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--white);
+  font-family:'Archivo',sans-serif;
+  font-weight:300;
+  font-size:16px;
+  line-height:1.65;
+  overflow-x:hidden;
+}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+
+/* ── NAV ── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:28px 56px;
+  transition:padding .4s,background .4s;
+}
+nav.stuck{
+  background:rgba(12,12,12,.96);
+  backdrop-filter:blur(12px);
+  padding:16px 56px;
+  border-bottom:1px solid var(--rule);
+}
+.logo{
+  font-family:'Archivo Black',sans-serif;
+  font-size:15px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--white);
+}
+.logo span{color:var(--green)}
+.nav-links{display:flex;gap:32px;list-style:none}
+.nav-links a{
+  font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--mid);transition:color .2s;
+}
+.nav-links a:hover{color:var(--white)}
+.nav-cta{
+  font-size:10px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
+  background:var(--green);color:var(--bg);
+  padding:11px 24px;transition:background .25s;
+}
+.nav-cta:hover{background:var(--green2)}
+
+/* ── HERO ── */
+#hero{
+  position:relative;min-height:100vh;
+  display:grid;grid-template-columns:1fr 1fr;
+  overflow:hidden;
+}
+.hero-img-col{
+  position:relative;overflow:hidden;
+}
+.hero-img-col img{
+  position:absolute;inset:0;
+  width:100%;height:100%;object-fit:cover;
+  filter:brightness(.55);
+}
+.hero-img-col::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(90deg,transparent 60%,var(--bg) 100%);
+}
+.hero-text-col{
+  position:relative;z-index:2;
+  display:flex;flex-direction:column;justify-content:flex-end;
+  padding:160px 56px 72px 48px;
+  background:var(--bg);
+}
+.hero-overline{
+  display:flex;align-items:center;gap:12px;
+  margin-bottom:32px;
+  opacity:0;animation:up .7s ease .2s forwards;
+}
+.hero-overline .pill{
+  background:var(--green);color:var(--bg);
+  font-size:9px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;
+  padding:4px 10px;
+}
+.hero-overline .loc{
+  font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--mid);
+}
+h1{
+  font-family:'Archivo Black',sans-serif;
+  font-size:clamp(52px,7vw,92px);
+  line-height:.92;letter-spacing:-.01em;
+  color:var(--white);
+  margin-bottom:32px;
+  opacity:0;animation:up .9s ease .3s forwards;
+}
+h1 em{
+  font-style:italic;font-family:'Archivo',sans-serif;
+  font-weight:300;font-size:.62em;
+  color:var(--mid);display:block;
+  margin-bottom:4px;letter-spacing:.02em;
+}
+.hero-desc{
+  font-size:15px;font-weight:300;color:var(--mid);
+  max-width:380px;line-height:1.75;margin-bottom:40px;
+  opacity:0;animation:up .8s ease .5s forwards;
+}
+.hero-desc strong{color:var(--white);font-weight:400}
+.hero-btns{
+  display:flex;gap:12px;flex-wrap:wrap;
+  opacity:0;animation:up .8s ease .65s forwards;
+}
+.btn-green{
+  font-size:10px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
+  background:var(--green);color:var(--bg);
+  padding:14px 32px;transition:background .25s;
+}
+.btn-green:hover{background:var(--green2)}
+.btn-ghost{
+  font-size:10px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
+  border:1px solid var(--rule);color:var(--mid);
+  padding:13px 32px;transition:all .25s;
+}
+.btn-ghost:hover{border-color:var(--white);color:var(--white)}
+
+/* ── STAT BAR ── */
+.stat-bar{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  border-top:1px solid var(--rule);
+  border-bottom:1px solid var(--rule);
+  background:var(--bg2);
+}
+.sb{
+  padding:32px 40px;
+  border-right:1px solid var(--rule);
+  text-align:center;
+}
+.sb:last-child{border-right:none}
+.sb-num{
+  font-family:'Archivo Black',sans-serif;
+  font-size:40px;color:var(--white);line-height:1;margin-bottom:6px;
+}
+.sb-num sup{font-size:.45em;color:var(--green)}
+.sb-lbl{font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--mid)}
+
+/* ── SECTIONS ── */
+.section{padding:96px 56px}
+.inner{max-width:1200px;margin:0 auto}
+
+/* ── ABOUT ── */
+#about{background:var(--bg)}
+.about-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:80px;align-items:center;
+}
+.about-tag{
+  font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--green);display:block;margin-bottom:16px;
+}
+.about-grid h2{
+  font-family:'Archivo Black',sans-serif;
+  font-size:clamp(36px,5vw,58px);line-height:.95;
+  margin-bottom:28px;
+}
+.about-grid h2 em{
+  font-style:italic;font-family:'Archivo',sans-serif;
+  font-weight:300;color:var(--mid);
+}
+.about-body p{
+  font-size:15px;color:var(--mid);line-height:1.8;margin-bottom:16px;
+}
+.about-body p strong{color:var(--white);font-weight:400}
+.about-body p:first-child{
+  font-size:18px;color:var(--white);font-weight:300;
+  font-style:italic;font-family:'Archivo',serif;line-height:1.6;
+  margin-bottom:20px;
+}
+.about-pillars{margin-top:36px;border-top:1px solid var(--rule)}
+.ap{
+  display:flex;gap:16px;align-items:flex-start;
+  padding:16px 0;border-bottom:1px solid var(--rule);
+}
+.ap-n{
+  font-family:'Archivo Black',sans-serif;
+  font-size:11px;color:var(--dim);min-width:24px;padding-top:3px;
+}
+.ap-t{font-size:13px;font-weight:400;color:var(--white);margin-bottom:2px}
+.ap-d{font-size:12.5px;color:var(--mid)}
+.about-imgs{display:flex;flex-direction:column;gap:12px}
+.ai{
+  overflow:hidden;border:1px solid var(--rule);
+  position:relative;
+}
+.ai img{transition:transform .6s ease}
+.ai:hover img{transform:scale(1.04)}
+.ai-lbl{
+  position:absolute;bottom:0;left:0;right:0;
+  background:linear-gradient(to top,rgba(12,12,12,.8) 0%,transparent 100%);
+  padding:24px 14px 10px;
+  font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(242,240,236,.6);
+}
+
+/* ── ARTISTS ── */
+#artists{background:var(--bg2)}
+.artists-head{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:40px;align-items:end;margin-bottom:56px;
+}
+.artists-head h2{
+  font-family:'Archivo Black',sans-serif;
+  font-size:clamp(36px,5vw,58px);line-height:.95;
+}
+.artists-head h2 em{
+  font-style:italic;font-family:'Archivo',sans-serif;
+  font-weight:300;color:var(--mid);
+}
+.artists-head p{
+  font-size:15px;color:var(--mid);line-height:1.8;
+  font-style:italic;font-family:'Archivo',sans-serif;
+}
+.artists-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:1px;background:var(--rule);border:1px solid var(--rule);
+}
+.ac{
+  background:var(--bg2);
+  overflow:hidden;transition:background .3s;
+  position:relative;
+}
+.ac:hover{background:var(--bg3)}
+.ac-photo{
+  height:240px;overflow:hidden;position:relative;
+}
+.ac-photo img{transition:transform .6s ease;filter:brightness(.85)}
+.ac:hover .ac-photo img{transform:scale(1.05);filter:brightness(.95)}
+.ac-photo::after{
+  content:'';position:absolute;bottom:0;left:0;right:0;height:80px;
+  background:linear-gradient(to top,var(--bg2),transparent);
+}
+.ac-body{padding:20px 24px 28px}
+.ac-name{
+  font-family:'Archivo Black',sans-serif;
+  font-size:20px;color:var(--white);line-height:1;margin-bottom:4px;
+}
+.ac-role{
+  font-size:9px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--green);margin-bottom:14px;
+}
+.ac-bio{font-size:13px;color:var(--mid);line-height:1.6}
+.ac-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:14px}
+.chip{
+  font-size:9px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;
+  border:1px solid var(--rule);color:var(--dim);padding:3px 9px;
+  transition:all .2s;
+}
+.ac:hover .chip{border-color:rgba(74,222,128,.3);color:var(--green)}
+
+/* ── SERVICES ── */
+#services{background:var(--bg)}
+.svc-head{text-align:center;margin-bottom:64px}
+.svc-head h2{
+  font-family:'Archivo Black',sans-serif;
+  font-size:clamp(40px,6vw,72px);line-height:.92;margin-top:12px;
+}
+.svc-head h2 em{
+  font-style:italic;font-family:'Archivo',sans-serif;
+  font-weight:300;color:var(--mid);
+}
+.svc-head p{font-size:15px;color:var(--mid);margin-top:16px;max-width:440px;margin-left:auto;margin-right:auto}
+.svcs{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:1px;background:var(--rule);border:1px solid var(--rule);
+}
+.svc{
+  background:var(--bg);padding:40px 32px;
+  position:relative;overflow:hidden;
+  transition:background .3s;
+}
+.svc:hover{background:var(--bg2)}
+.svc::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:var(--green);transform:scaleX(0);transform-origin:left;
+  transition:transform .4s;
+}
+.svc:hover::before{transform:scaleX(1)}
+.svc-bg{
+  position:absolute;bottom:-12px;right:-4px;
+  font-family:'Archivo Black',sans-serif;
+  font-size:96px;color:rgba(242,240,236,.03);
+  line-height:1;user-select:none;pointer-events:none;
+}
+.svc-icon{
+  width:38px;height:38px;border:1px solid var(--rule);
+  display:flex;align-items:center;justify-content:center;
+  font-size:15px;margin-bottom:22px;color:var(--green);
+  transition:border-color .3s,background .3s;
+}
+.svc:hover .svc-icon{border-color:var(--green);background:rgba(74,222,128,.08)}
+.svc-name{
+  font-family:'Archivo Black',sans-serif;
+  font-size:24px;color:var(--white);line-height:1;margin-bottom:6px;
+}
+.svc-tag{
+  font-size:9px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--green);margin-bottom:16px;
+}
+.svc-desc{font-size:14px;color:var(--mid);line-height:1.75;margin-bottom:24px}
+.svc-list{list-style:none;display:flex;flex-direction:column;gap:7px}
+.svc-list li{
+  font-size:12.5px;color:var(--dim);
+  display:flex;align-items:center;gap:10px;
+}
+.svc-list li::before{content:'—';color:var(--green);flex-shrink:0}
+.svc-link{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:10px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--green);margin-top:24px;
+  border-bottom:1px solid rgba(74,222,128,.3);padding-bottom:2px;
+  transition:gap .2s,border-color .2s;
+}
+.svc-link:hover{gap:14px;border-color:var(--green)}
+
+/* ── GALLERY ── */
+#gallery{background:var(--bg2);padding-bottom:0}
+.gal-head{
+  display:flex;align-items:flex-end;justify-content:space-between;
+  padding:80px 56px 48px;flex-wrap:wrap;gap:20px;
+  border-bottom:1px solid var(--rule);
+}
+.gal-head h2{
+  font-family:'Archivo Black',sans-serif;
+  font-size:clamp(44px,7vw,88px);line-height:.88;
+}
+.gal-head h2 span{
+  display:block;
+  font-style:italic;font-family:'Archivo',sans-serif;
+  font-weight:300;font-size:.46em;color:var(--mid);margin-bottom:4px;
+}
+.gal-ig{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:10px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
+  border:1px solid var(--rule);color:var(--mid);
+  padding:12px 22px;transition:all .25s;flex-shrink:0;
+}
+.gal-ig:hover{border-color:var(--green);color:var(--green)}
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(12,1fr);
+  grid-template-rows:280px 240px;
+  gap:3px;background:var(--rule);
+}
+.gp{
+  overflow:hidden;cursor:pointer;position:relative;
+  background:var(--bg3);
+}
+.gp img{transition:transform .7s ease;filter:brightness(.8)}
+.gp:hover img{transform:scale(1.06);filter:brightness(1)}
+.gp-cap{
+  position:absolute;bottom:0;left:0;right:0;
+  background:linear-gradient(to top,rgba(12,12,12,.75) 0%,transparent 100%);
+  padding:24px 14px 10px;
+  opacity:0;transition:opacity .3s;
+  font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+  color:rgba(242,240,236,.85);
+}
+.gp:hover .gp-cap{opacity:1}
+.gp:nth-child(1){grid-column:span 5;grid-row:span 2}
+.gp:nth-child(2){grid-column:span 4}
+.gp:nth-child(3){grid-column:span 3}
+.gp:nth-child(4){grid-column:span 3}
+.gp:nth-child(5){grid-column:span 4}
+.gp:nth-child(6){grid-column:span 5}
+.gal-foot{
+  padding:20px 56px;text-align:center;
+  border-top:1px solid var(--rule);
+}
+.gal-foot p{font-size:13px;color:var(--mid);font-style:italic}
+.gal-foot a{color:var(--green);text-decoration:none}
+
+/* ── REVIEWS ── */
+#reviews{background:var(--bg)}
+.rev-head{text-align:center;margin-bottom:64px}
+.rev-head h2{
+  font-family:'Archivo Black',sans-serif;
+  font-size:clamp(36px,5.5vw,68px);line-height:.92;margin-top:12px;
+}
+.rev-head h2 em{
+  font-style:italic;font-family:'Archivo',sans-serif;
+  font-weight:300;color:var(--mid);
+}
+.rev-score{
+  display:flex;align-items:center;gap:16px;
+  justify-content:center;margin-top:24px;
+}
+.rs-num{
+  font-family:'Archivo Black',sans-serif;
+  font-size:52px;color:var(--white);line-height:1;
+}
+.rs-stars{color:var(--green);font-size:16px;letter-spacing:3px}
+.rs-count{font-size:12px;color:var(--mid);margin-top:4px;letter-spacing:.08em}
+.rev-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:1px;background:var(--rule);border:1px solid var(--rule);
+}
+.rc{
+  background:var(--bg);padding:32px 28px;
+  transition:background .3s;
+}
+.rc:hover{background:var(--bg2)}
+.rc-stars{color:var(--green);font-size:13px;letter-spacing:2px;margin-bottom:18px}
+.rc-q{
+  font-size:16px;font-weight:300;font-style:italic;font-family:'Archivo',sans-serif;
+  color:var(--white);line-height:1.65;margin-bottom:20px;
+}
+.rc-meta{
+  display:flex;justify-content:space-between;
+  padding-top:16px;border-top:1px solid var(--rule);
+}
+.rc-name{font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--white)}
+.rc-date{font-size:11px;color:var(--dim)}
+.rev-cta{text-align:center;margin-top:40px}
+.rev-cta a{
+  font-size:11px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--mid);border-bottom:1px solid var(--rule);padding-bottom:3px;
+  transition:all .2s;
+}
+.rev-cta a:hover{color:var(--green);border-color:var(--green)}
+
+/* ── AFTERCARE ── */
+#aftercare{background:var(--bg2)}
+.ac-layout{
+  display:grid;grid-template-columns:300px 1fr;gap:80px;
+}
+.ac-left h2{
+  font-family:'Archivo Black',sans-serif;
+  font-size:clamp(34px,4.5vw,52px);line-height:.95;margin-top:12px;
+}
+.ac-left h2 em{
+  font-style:italic;font-family:'Archivo',sans-serif;
+  font-weight:300;color:var(--mid);
+}
+.ac-left p{font-size:15px;color:var(--mid);line-height:1.8;margin-top:16px}
+.ac-left a{
+  display:inline-block;margin-top:28px;
+  font-size:10px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--green);color:var(--bg);padding:12px 26px;
+  transition:background .25s;
+}
+.ac-left a:hover{background:var(--green2)}
+.ac-steps{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:1px;background:var(--rule);border:1px solid var(--rule);
+  align-self:start;
+}
+.acs{
+  background:var(--bg2);padding:26px 22px;
+  transition:background .25s;position:relative;overflow:hidden;
+}
+.acs:hover{background:var(--bg3)}
+.acs-bg{
+  position:absolute;bottom:-10px;right:-4px;
+  font-family:'Archivo Black',sans-serif;
+  font-size:76px;color:rgba(74,222,128,.05);
+  line-height:1;pointer-events:none;
+}
+.acs-t{
+  font-size:10px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--green);margin-bottom:8px;
+}
+.acs-d{font-size:13px;color:var(--mid);line-height:1.6}
+
+/* ── FAQ ── */
+#faq{background:var(--bg)}
+.faq-wrap{display:grid;grid-template-columns:1fr 1.4fr;gap:80px}
+.faq-l h2{
+  font-family:'Archivo Black',sans-serif;
+  font-size:clamp(32px,4.5vw,52px);line-height:.95;margin-top:12px;
+}
+.faq-l h2 em{
+  font-style:italic;font-family:'Archivo',sans-serif;
+  font-weight:300;color:var(--mid);
+}
+.faq-l p{font-size:15px;color:var(--mid);line-height:1.8;margin-top:16px}
+.faq-l a{
+  display:inline-block;margin-top:24px;
+  font-size:10px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;
+  border:1px solid var(--rule);color:var(--mid);padding:11px 22px;
+  transition:all .25s;
+}
+.faq-l a:hover{border-color:var(--green);color:var(--green)}
+.faq-r .fi{border-bottom:1px solid var(--rule)}
+.fq{
+  width:100%;background:none;border:none;cursor:pointer;
+  padding:20px 0;text-align:left;
+  display:flex;justify-content:space-between;align-items:center;gap:20px;
+}
+.fq-t{font-size:14px;font-weight:400;color:var(--white);line-height:1.3}
+.fq-i{
+  width:26px;height:26px;border:1px solid var(--rule);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--mid);font-size:17px;flex-shrink:0;
+  transition:all .25s;
+}
+.fi.open .fq-i{background:var(--green);border-color:var(--green);color:var(--bg);transform:rotate(45deg)}
+.fa{
+  font-size:14px;color:var(--mid);line-height:1.75;
+  max-height:0;overflow:hidden;
+  transition:max-height .4s ease,padding .3s;
+}
+.fi.open .fa{max-height:220px;padding-bottom:20px}
+
+/* ── CONTACT ── */
+#contact{background:var(--bg2);padding:0}
+.contact-wrap{display:grid;grid-template-columns:1fr 1fr}
+.c-left{
+  padding:80px 56px;
+  border-right:1px solid var(--rule);
+}
+.c-left h2{
+  font-family:'Archivo Black',sans-serif;
+  font-size:clamp(36px,4.5vw,56px);line-height:.92;margin-top:10px;margin-bottom:6px;
+}
+.c-left h2 em{
+  font-style:italic;font-family:'Archivo',sans-serif;
+  font-weight:300;color:var(--mid);
+}
+.c-left > p{
+  font-size:15px;color:var(--mid);line-height:1.75;
+  max-width:420px;margin:16px 0 36px;
+  font-style:italic;
+}
+form{display:flex;flex-direction:column;gap:0}
+.f{margin-bottom:18px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:18px}
+label{
+  display:block;margin-bottom:7px;
+  font-size:9px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--mid);
+}
+input,textarea,select{
+  width:100%;background:var(--bg);border:1px solid var(--rule);
+  color:var(--white);
+  font-family:'Archivo',sans-serif;font-size:14px;font-weight:300;
+  padding:12px 16px;outline:none;
+  transition:border-color .25s;
+  -webkit-appearance:none;appearance:none;
+}
+input:focus,textarea:focus,select:focus{border-color:rgba(74,222,128,.5)}
+input::placeholder,textarea::placeholder{color:var(--dim)}
+select option{background:var(--bg);color:var(--white)}
+textarea{min-height:110px;resize:vertical}
+.f-btn{
+  margin-top:8px;align-self:flex-start;
+  background:var(--green);color:var(--bg);border:none;
+  font-family:'Archivo',sans-serif;font-size:10px;font-weight:500;
+  letter-spacing:.2em;text-transform:uppercase;
+  padding:15px 38px;cursor:pointer;transition:background .25s;
+}
+.f-btn:hover{background:var(--green2)}
+.f-note{font-size:11px;color:var(--dim);margin-top:12px}
+.f-ok{
+  display:none;background:var(--bg3);border:1px solid var(--rule);
+  padding:24px;margin-top:20px;text-align:center;
+}
+.f-ok p{font-size:16px;color:var(--green);font-style:italic}
+.c-right{
+  padding:80px 56px;
+  display:flex;flex-direction:column;gap:40px;
+}
+.ci-title{
+  font-size:9px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--green);margin-bottom:16px;
+  padding-bottom:12px;border-bottom:1px solid var(--rule);
+}
+.ci-row{
+  display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--rule);
+}
+.ci-row:last-child{border-bottom:none}
+.ci-lbl{
+  font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--white);min-width:72px;flex-shrink:0;padding-top:2px;
+}
+.ci-v{font-size:14px;color:var(--mid);line-height:1.6}
+.ci-v a{color:var(--mid);transition:color .2s}
+.ci-v a:hover{color:var(--green)}
+.hrs{display:flex;flex-direction:column;gap:0}
+.hr{
+  display:flex;justify-content:space-between;
+  padding:10px 0;border-bottom:1px solid var(--rule);font-size:13px;
+}
+.hr:last-child{border-bottom:none}
+.hd{color:var(--white);font-weight:400}
+.ht{color:var(--mid);font-size:12px}
+.acc-g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ai2{
+  display:flex;align-items:center;gap:8px;
+  font-size:12px;color:var(--mid);
+}
+.ai2::before{content:'';width:12px;height:1px;background:var(--green);flex-shrink:0}
+
+/* ── MAP ── */
+.map-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:17px 56px;background:var(--bg);
+  border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);
+  flex-wrap:wrap;gap:12px;
+}
+.map-addr{font-size:13px;color:var(--mid)}
+.map-addr strong{color:var(--white);font-weight:400}
+.map-btns{display:flex;gap:8px}
+.mb{
+  font-size:9px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;
+  padding:10px 18px;transition:all .25s;
+}
+.mb-g{background:var(--green);color:var(--bg)}
+.mb-g:hover{background:var(--green2)}
+.mb-o{border:1px solid var(--rule);color:var(--mid)}
+.mb-o:hover{border-color:var(--green);color:var(--green)}
+.map-frame{height:420px;overflow:hidden}
+.map-frame iframe{width:100%;height:100%;border:none;filter:grayscale(60%) brightness(.55) contrast(1.2)}
+
+/* ── FOOTER ── */
+footer{background:var(--bg);padding:60px 56px 28px;border-top:1px solid var(--rule)}
+.ft{
+  display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;
+  gap:48px;margin-bottom:48px;
+  padding-bottom:48px;border-bottom:1px solid var(--rule);
+}
+.fl-logo{
+  font-family:'Archivo Black',sans-serif;
+  font-size:14px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--white);display:block;margin-bottom:14px;
+}
+.fl-logo span{color:var(--green)}
+.fl-brand p{font-size:14px;color:var(--mid);line-height:1.7;max-width:240px}
+.fl-social{display:flex;gap:8px;margin-top:20px}
+.fls{
+  width:34px;height:34px;border:1px solid var(--rule);
+  display:flex;align-items:center;justify-content:center;
+  font-size:14px;color:var(--mid);transition:all .25s;
+}
+.fls:hover{border-color:var(--green);color:var(--green)}
+.fc h4{
+  font-size:9px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--mid);margin-bottom:16px;
+}
+.fl{list-style:none;display:flex;flex-direction:column;gap:9px}
+.fl a{font-size:14px;color:var(--mid);transition:color .2s}
+.fl a:hover{color:var(--white)}
+.fhrs{display:flex;flex-direction:column}
+.fhr{
+  display:flex;justify-content:space-between;
+  padding:8px 0;border-bottom:1px solid var(--rule);font-size:12.5px;
+}
+.fhr:last-child{border-bottom:none}
+.fhd{color:var(--mid)}
+.fht{color:var(--dim);font-size:11px}
+.ft-bot{
+  display:flex;align-items:center;justify-content:space-between;
+  flex-wrap:wrap;gap:12px;
+}
+.ft-bot p{font-size:11px;color:var(--dim)}
+.ft-tags{display:flex;gap:8px;flex-wrap:wrap}
+.ftag{
+  font-size:9px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--dim);border:1px solid var(--rule);padding:4px 10px;
+}
+
+/* ── REVEAL ── */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
+.reveal.vis{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}
+.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1100px){
+  #hero{grid-template-columns:1fr}
+  .hero-img-col{display:none}
+  .hero-text-col{padding:140px 32px 64px}
+  .artists-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr;gap:48px}
+  .contact-wrap{grid-template-columns:1fr}
+  .c-left{border-right:none;border-bottom:1px solid var(--rule)}
+  .faq-wrap{grid-template-columns:1fr;gap:40px}
+  .ac-layout{grid-template-columns:1fr;gap:40px}
+}
+@media(max-width:900px){
+  nav{padding:18px 24px}
+  nav.stuck{padding:13px 24px}
+  .nav-links,.nav-cta{display:none}
+  .section{padding:64px 24px}
+  .stat-bar{grid-template-columns:repeat(2,1fr)}
+  .svcs{grid-template-columns:1fr}
+  .rev-grid{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);grid-template-rows:auto}
+  .gp:nth-child(1){grid-column:span 2;grid-row:span 1}
+  .gp:nth-child(6){grid-column:span 2}
+  .artists-grid{grid-template-columns:1fr}
+  .ft{grid-template-columns:1fr 1fr;gap:28px}
+  .gal-head,.gal-foot,.map-bar{padding-left:24px;padding-right:24px}
+  .c-left,.c-right{padding:48px 24px}
+}
+@media(max-width:600px){
+  .stat-bar{grid-template-columns:1fr 1fr}
+  .ac-steps{grid-template-columns:1fr}
+  .ft{grid-template-columns:1fr}
+  .f2{grid-template-columns:1fr}
+  .artists-head{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="logo">Society<span>XIII</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#artists">Artists</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#aftercare">Aftercare</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Book Appointment</a>
+</nav>
+
+
+<!-- ══════ HERO ══════ -->
+<section id="hero">
+  <div class="hero-img-col">
+    <img src="https://images.unsplash.com/photo-1542396601-dca920ea2807?auto=format&fit=crop&w=1200&q=85" alt="Tattoo artwork at Society Thirteen"/>
+  </div>
+  <div class="hero-text-col">
+    <div class="hero-overline">
+      <div class="pill">Nottingham's Most Reviewed</div>
+      <span class="loc">213 Mansfield Rd, NG1</span>
+    </div>
+    <h1>
+      <em>Nottingham's</em>
+      Society<br>Thirteen
+    </h1>
+    <p class="hero-desc">
+      Custom tattoo studio in the heart of Nottingham.
+      <strong>724 five-star reviews.</strong> Fine line, Japanese, cover-ups and bespoke design — appointment only.
+    </p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-green">Book Appointment</a>
+      <a href="#gallery" class="btn-ghost">View Portfolio</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- Stat bar -->
+<div class="stat-bar reveal">
+  <div class="sb">
+    <div class="sb-num">5.0<sup>★</sup></div>
+    <div class="sb-lbl">Google Rating</div>
+  </div>
+  <div class="sb">
+    <div class="sb-num">724<sup>+</sup></div>
+    <div class="sb-lbl">Verified Reviews</div>
+  </div>
+  <div class="sb">
+    <div class="sb-num">4<sup>+</sup></div>
+    <div class="sb-lbl">Resident Artists</div>
+  </div>
+  <div class="sb">
+    <div class="sb-num">10<sup>+</sup></div>
+    <div class="sb-lbl">Years in Nottingham</div>
+  </div>
+</div>
+
+
+<!-- ══════ ABOUT ══════ -->
+<section id="about" class="section">
+  <div class="inner">
+    <div class="about-grid">
+      <div class="reveal">
+        <span class="about-tag">Our Studio</span>
+        <h2>Where every<br>piece is <em>one<br>of a kind</em></h2>
+        <div class="about-body">
+          <p>Nottingham's most reviewed tattoo studio — and that reputation is built on one thing: work that speaks for itself.</p>
+          <p>Society Thirteen sits at <strong>213 Mansfield Road</strong> in the heart of Nottingham. Our resident artists specialise in everything from ultra-fine line work to full Japanese sleeves — all by appointment, all completely custom.</p>
+          <p>Every piece we make is designed for one person. We don't do off-the-shelf. We don't rush. We don't compromise on the finish.</p>
+        </div>
+        <div class="about-pillars">
+          <div class="ap"><div class="ap-n">I</div><div><div class="ap-t">Completely Custom</div><div class="ap-d">Every design is made from scratch, for you.</div></div></div>
+          <div class="ap"><div class="ap-n">II</div><div><div class="ap-t">Appointment Only</div><div class="ap-d">No walk-ins. Full focus on every client, every time.</div></div></div>
+          <div class="ap"><div class="ap-n">III</div><div><div class="ap-t">Spotless Studio</div><div class="ap-d">Clinical hygiene standards. Reviewed by 724 clients.</div></div></div>
+          <div class="ap"><div class="ap-n">IV</div><div><div class="ap-t">Aftercare Included</div><div class="ap-d">A full aftercare kit and ongoing support as standard.</div></div></div>
+        </div>
+      </div>
+      <div class="about-imgs reveal d2">
+        <div class="ai" style="height:340px">
+          <img src="https://images.unsplash.com/photo-1598223029423-68f8b2a67b04?auto=format&fit=crop&w=900&q=80" alt="Society Thirteen studio"/>
+          <div class="ai-lbl">213 Mansfield Rd, Nottingham</div>
+        </div>
+        <div class="ai" style="height:220px">
+          <img src="https://images.unsplash.com/photo-1590246814883-55f8adec79e7?auto=format&fit=crop&w=900&q=80" alt="Tattoo artist at work"/>
+          <div class="ai-lbl">Custom work in progress</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════ ARTISTS ══════ -->
+<section id="artists" class="section">
+  <div class="inner">
+    <div class="artists-head reveal">
+      <div>
+        <span class="about-tag">The Artists</span>
+        <h2>Meet the<br><em>team</em></h2>
+      </div>
+      <p>Four artists, four distinct styles. Browse their work and book with whoever fits your vision.</p>
+    </div>
+    <div class="artists-grid">
+      <div class="ac reveal">
+        <div class="ac-photo"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&h=480&q=80" alt="Ash — Lead Artist"/></div>
+        <div class="ac-body">
+          <div class="ac-name">Ash</div>
+          <div class="ac-role">Lead Artist · Co-Founder</div>
+          <p class="ac-bio">The name most associated with Society Thirteen. Ash is known for his precision, his honesty about what'll work, and his ability to produce pieces that genuinely exceed what clients pictured.</p>
+          <div class="ac-chips"><span class="chip">Fine Line</span><span class="chip">Japanese</span><span class="chip">Custom</span><span class="chip">Cover-ups</span></div>
+        </div>
+      </div>
+      <div class="ac reveal d1">
+        <div class="ac-photo"><img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=600&h=480&q=80" alt="Rowan — Tattoo Artist"/></div>
+        <div class="ac-body">
+          <div class="ac-name">Rowan</div>
+          <div class="ac-role">Tattoo Artist</div>
+          <p class="ac-bio">Rowan specialises in fine line and memorial work. Clients describe her as calming, thorough, and attentive — someone who checks in throughout and takes the time to make sure every detail is right.</p>
+          <div class="ac-chips"><span class="chip">Fine Line</span><span class="chip">Memorial</span><span class="chip">Custom</span></div>
+        </div>
+      </div>
+      <div class="ac reveal d2">
+        <div class="ac-photo"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&h=480&q=80" alt="Morgan — Acid BBQ"/></div>
+        <div class="ac-body">
+          <div class="ac-name">Morgan</div>
+          <div class="ac-role">Tattoo Artist · Acid BBQ</div>
+          <p class="ac-bio">Known in the studio as Acid BBQ, Morgan brings a distinctive creative energy to every commission. Patient, hygiene-focused, and completely dedicated to the result.</p>
+          <div class="ac-chips"><span class="chip">Custom</span><span class="chip">Bold Work</span><span class="chip">Illustrative</span></div>
+        </div>
+      </div>
+      <div class="ac reveal d3">
+        <div class="ac-photo"><img src="https://images.unsplash.com/photo-1522556189639-b150ed9c4330?auto=format&fit=crop&w=600&h=480&q=80" alt="Casey — Studio Manager"/></div>
+        <div class="ac-body">
+          <div class="ac-name">Casey</div>
+          <div class="ac-role">Studio Manager</div>
+          <p class="ac-bio">Casey keeps Society Thirteen running. First point of contact for bookings and consultations — clients consistently mention her warmth and the ease of the whole process from first enquiry to appointment day.</p>
+          <div class="ac-chips"><span class="chip">Bookings</span><span class="chip">Consultations</span><span class="chip">Aftercare</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════ SERVICES ══════ -->
+<section id="services" class="section">
+  <div class="inner">
+    <div class="svc-head reveal">
+      <span class="about-tag">What We Do</span>
+      <h2>Our <em>services</em></h2>
+      <p>All work is appointment only. All designs are custom — nothing is copied or reused.</p>
+    </div>
+    <div class="svcs">
+      <div class="svc reveal">
+        <div class="svc-bg">I</div>
+        <div class="svc-icon">✦</div>
+        <div class="svc-name">Custom Tattoos</div>
+        <div class="svc-tag">Design · Placement · Execution</div>
+        <p class="svc-desc">Every piece starts with a conversation. We work with you on design, style and placement until it's exactly right — then we execute it to the highest standard.</p>
+        <ul class="svc-list">
+          <li>Free design consultation</li>
+          <li>All sizes — small to full sleeve</li>
+          <li>Multi-session work welcome</li>
+          <li>Honest advice on what'll work</li>
+        </ul>
+        <a href="#contact" class="svc-link">Book Now →</a>
+      </div>
+      <div class="svc reveal d1">
+        <div class="svc-bg">II</div>
+        <div class="svc-icon">◈</div>
+        <div class="svc-name">Fine Line & Japanese</div>
+        <div class="svc-tag">Precision · Detail · Longevity</div>
+        <p class="svc-desc">Ash and Rowan specialise in fine line work and traditional Japanese — two styles that require exceptional precision and clean execution to stand the test of time.</p>
+        <ul class="svc-list">
+          <li>Ultra-fine line work</li>
+          <li>Japanese traditional & neo-trad</li>
+          <li>Botanicals, portraits, geometry</li>
+          <li>Memorial and tribute pieces</li>
+        </ul>
+        <a href="#contact" class="svc-link">Book Now →</a>
+      </div>
+      <div class="svc reveal d2">
+        <div class="svc-bg">III</div>
+        <div class="svc-icon">◌</div>
+        <div class="svc-name">Cover-Ups & Reworks</div>
+        <div class="svc-tag">Transform · Redesign · Renew</div>
+        <p class="svc-desc">Old ink you've grown out of? Our artists approach cover-up work creatively — assessing what's possible and designing something new that genuinely excites you.</p>
+        <ul class="svc-list">
+          <li>Assessment of existing tattoo</li>
+          <li>Custom design created to cover</li>
+          <li>Touch-ups and reworks available</li>
+          <li>Honest consultation on options</li>
+        </ul>
+        <a href="#contact" class="svc-link">Book Now →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════ GALLERY ══════ -->
+<section id="gallery">
+  <div class="gal-head reveal">
+    <h2><span>Recent</span>Portfolio</h2>
+    <a href="https://www.facebook.com/societythirteen" target="_blank" class="gal-ig">View on Facebook ↗</a>
+  </div>
+  <div class="gallery-grid">
+    <div class="gp"><img src="https://images.unsplash.com/photo-1542396601-dca920ea2807?auto=format&fit=crop&w=900&q=80" alt="Custom tattoo"/><span class="gp-cap">Custom Work</span></div>
+    <div class="gp"><img src="https://images.unsplash.com/photo-1561211919-1b5db1e45671?auto=format&fit=crop&w=600&q=80" alt="Fine line tattoo"/><span class="gp-cap">Fine Line</span></div>
+    <div class="gp"><img src="https://images.unsplash.com/photo-1559393923-9ece7c33d47c?auto=format&fit=crop&w=600&q=80" alt="Blackwork"/><span class="gp-cap">Blackwork</span></div>
+    <div class="gp"><img src="https://images.unsplash.com/photo-1530648672528-82af2ecb5e47?auto=format&fit=crop&w=600&q=80" alt="Cover up tattoo"/><span class="gp-cap">Cover-Up</span></div>
+    <div class="gp"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=600&q=80" alt="Detail work"/><span class="gp-cap">Detail Work</span></div>
+    <div class="gp"><img src="https://images.unsplash.com/photo-1587651915577-9fca6b81be30?auto=format&fit=crop&w=900&q=80" alt="Colour piece"/><span class="gp-cap">Colour Piece</span></div>
+  </div>
+  <div class="gal-foot">
+    <p>Full portfolio updated regularly on <a href="https://www.facebook.com/societythirteen" target="_blank">Facebook</a> and Instagram.</p>
+  </div>
+</section>
+
+
+<!-- ══════ REVIEWS ══════ -->
+<section id="reviews" class="section">
+  <div class="inner">
+    <div class="rev-head reveal">
+      <span class="about-tag">724 Verified Reviews</span>
+      <h2>What Nottingham<br><em>is saying</em></h2>
+      <div class="rev-score">
+        <div class="rs-num">5.0</div>
+        <div>
+          <div class="rs-stars">★★★★★</div>
+          <div class="rs-count">724 Google Reviews · Nottingham's highest rated tattoo studio</div>
+        </div>
+      </div>
+    </div>
+    <div class="rev-grid">
+      <div class="rc reveal">
+        <div class="rc-stars">★★★★★</div>
+        <p class="rc-q">"Got leaves running down my upper arm done by Rowan and I couldn't be happier. The whole experience was great and so friendly. So happy with how it turned out."</p>
+        <div class="rc-meta"><span class="rc-name">Jacob F.</span><span class="rc-date">4 months ago</span></div>
+      </div>
+      <div class="rc reveal d1">
+        <div class="rc-stars">★★★★★</div>
+        <p class="rc-q">"Right from the start I felt comfortable and completely looked after. Such a great experience for my first tattoo — couldn't recommend it more."</p>
+        <div class="rc-meta"><span class="rc-name">Craig Bates</span><span class="rc-date">6 months ago</span></div>
+      </div>
+      <div class="rc reveal d2">
+        <div class="rc-stars">★★★★★</div>
+        <p class="rc-q">"Rowan was so accommodating. I wanted to immortalise my darling Luna who passed. She asked if I needed water, made sure I was okay throughout. The result was incredible."</p>
+        <div class="rc-meta"><span class="rc-name">Isabella Armstrong</span><span class="rc-date">9 months ago</span></div>
+      </div>
+      <div class="rc reveal">
+        <div class="rc-stars">★★★★★</div>
+        <p class="rc-q">"Ash was friendly, informative and the studio is spotless. He made the session as relaxing as possible. Can't recommend Society Thirteen highly enough."</p>
+        <div class="rc-meta"><span class="rc-name">Oliver Pinnick</span><span class="rc-date">3 years ago</span></div>
+      </div>
+      <div class="rc reveal d1">
+        <div class="rc-stars">★★★★★</div>
+        <p class="rc-q">"Ash was incredible — calming, helpful, and honest during consultation. He told me my original idea wouldn't age well and suggested something better. It exceeded my expectations."</p>
+        <div class="rc-meta"><span class="rc-name">Thomas Watts</span><span class="rc-date">3 years ago</span></div>
+      </div>
+      <div class="rc reveal d2">
+        <div class="rc-stars">★★★★★</div>
+        <p class="rc-q">"Ash designed a stunning, one-of-a-kind Japanese dragon forearm sleeve that exceeded my expectations. He carefully considered every detail. I have a piece I'll cherish forever."</p>
+        <div class="rc-meta"><span class="rc-name">Daniel</span><span class="rc-date">1 year ago</span></div>
+      </div>
+    </div>
+    <div class="rev-cta reveal">
+      <a href="https://g.co/kgs/society13nottingham" target="_blank">Read all 724 reviews on Google →</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════ AFTERCARE ══════ -->
+<section id="aftercare" class="section">
+  <div class="inner">
+    <div class="ac-layout">
+      <div class="reveal">
+        <span class="about-tag">Healing Guide</span>
+        <h2>Tattoo<br><em>aftercare</em></h2>
+        <p>A great tattoo needs great aftercare. Follow these steps to protect your investment and keep the detail crisp for years.</p>
+        <a href="#contact">Ask Us Anything →</a>
+      </div>
+      <div class="ac-steps reveal d2">
+        <div class="acs"><div class="acs-bg">01</div><div class="acs-t">Keep covered</div><p class="acs-d">Leave the wrap on 2–4 hours after your session, as your artist advises.</p></div>
+        <div class="acs"><div class="acs-bg">02</div><div class="acs-t">Wash gently</div><p class="acs-d">Lukewarm water, fragrance-free soap. Pat dry — never rub.</p></div>
+        <div class="acs"><div class="acs-bg">03</div><div class="acs-t">Moisturise daily</div><p class="acs-d">Thin layer of unscented lotion 2–3× per day. Avoid Vaseline.</p></div>
+        <div class="acs"><div class="acs-bg">04</div><div class="acs-t">Block the sun</div><p class="acs-d">No direct sun or sunbeds for 4 weeks. SPF 50+ once healed.</p></div>
+        <div class="acs"><div class="acs-bg">05</div><div class="acs-t">No soaking</div><p class="acs-d">Avoid pools and long baths for 2–3 weeks. Showers are fine.</p></div>
+        <div class="acs"><div class="acs-bg">06</div><div class="acs-t">Don't pick</div><p class="acs-d">Peeling and itching is normal. Let it shed naturally to preserve detail.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════ FAQ ══════ -->
+<section id="faq" class="section">
+  <div class="inner">
+    <div class="faq-wrap">
+      <div class="faq-l reveal">
+        <span class="about-tag">FAQ</span>
+        <h2>Common<br><em>questions.</em></h2>
+        <p>Can't find what you need? Get in touch directly — Casey responds quickly to all enquiries.</p>
+        <a href="#contact">Contact Us</a>
+      </div>
+      <div class="faq-r reveal d1">
+        <div class="fi">
+          <button class="fq" onclick="faqT(this)"><span class="fq-t">Do you accept walk-ins?</span><div class="fq-i">+</div></button>
+          <div class="fa">No — Society Thirteen is appointment only. This means every client gets the artist's full preparation and attention. Please book via the contact form or get in touch to check availability.</div>
+        </div>
+        <div class="fi">
+          <button class="fq" onclick="faqT(this)"><span class="fq-t">How much does a tattoo cost?</span><div class="fq-i">+</div></button>
+          <div class="fa">Pricing depends on size, complexity, placement and time. We offer exceptional quality at fair prices — multiple reviews highlight great value. Get in touch with your idea for a personalised quote. A deposit is required to book.</div>
+        </div>
+        <div class="fi">
+          <button class="fq" onclick="faqT(this)"><span class="fq-t">I'm nervous — is that okay?</span><div class="fq-i">+</div></button>
+          <div class="fa">Completely normal, and we're very good at it. Our artists check in throughout every session, take breaks whenever needed, and never rush. A huge portion of our 724 reviews are from first-timers who came in nervous and left delighted.</div>
+        </div>
+        <div class="fi">
+          <button class="fq" onclick="faqT(this)"><span class="fq-t">Can you cover an old tattoo?</span><div class="fq-i">+</div></button>
+          <div class="fa">Yes — cover-up work is something we do regularly. We'll assess your existing tattoo honestly and design something new that works over it. Not sure if yours can be covered? Just ask and we'll tell you straight.</div>
+        </div>
+        <div class="fi">
+          <button class="fq" onclick="faqT(this)"><span class="fq-t">How do I book?</span><div class="fq-i">+</div></button>
+          <div class="fa">Fill in the contact form below with your idea, preferred artist, and any reference images. Casey will get back to you quickly to discuss availability and next steps. A deposit confirms your slot.</div>
+        </div>
+        <div class="fi">
+          <button class="fq" onclick="faqT(this)"><span class="fq-t">Do you provide an aftercare kit?</span><div class="fq-i">+</div></button>
+          <div class="fa">Yes — every client receives a full aftercare kit and guidance after their session. We're also available for follow-up questions while you're healing. Several reviews specifically mention how valued this makes clients feel.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════ CONTACT ══════ -->
+<section id="contact">
+  <div class="contact-wrap">
+    <div class="c-left">
+      <span class="about-tag">Book With Us</span>
+      <h2>Get in <em>touch.</em></h2>
+      <p>Tell us your idea and we'll get back to you within 24 hours to discuss, advise, and arrange a date.</p>
+      <form id="enqF" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <input type="hidden" name="_subject" value="New booking enquiry — Society Thirteen"/>
+        <div class="f2">
+          <div><label for="fn">First Name</label><input type="text" id="fn" name="first_name" placeholder="First name" required/></div>
+          <div><label for="ln">Last Name</label><input type="text" id="ln" name="last_name" placeholder="Last name" required/></div>
+        </div>
+        <div class="f2">
+          <div><label for="em">Email</label><input type="email" id="em" name="email" placeholder="your@email.com" required/></div>
+          <div><label for="ph">Phone (optional)</label><input type="tel" id="ph" name="phone" placeholder="+44 ..."/></div>
+        </div>
+        <div class="f"><label for="sv">Service</label>
+          <select id="sv" name="service">
+            <option value="">— Select service —</option>
+            <option>Custom Tattoo</option>
+            <option>Fine Line</option>
+            <option>Japanese / Traditional</option>
+            <option>Cover-Up / Rework</option>
+            <option>Memorial Piece</option>
+            <option>Consultation Only</option>
+          </select>
+        </div>
+        <div class="f"><label for="ar">Preferred Artist</label>
+          <select id="ar" name="artist">
+            <option value="">— No preference —</option>
+            <option>Ash</option>
+            <option>Rowan</option>
+            <option>Morgan (Acid BBQ)</option>
+          </select>
+        </div>
+        <div class="f"><label for="mg">Tell us about your idea</label>
+          <textarea id="mg" name="message" placeholder="Describe your tattoo — style, size, placement, and any reference images or inspiration you have in mind..." required></textarea>
+        </div>
+        <button type="submit" class="f-btn">Send Enquiry →</button>
+        <p class="f-note">We reply within 24 hours. A deposit is required to confirm your booking date.</p>
+      </form>
+      <div class="f-ok" id="fOk"><p>"Enquiry received — we'll be in touch soon."</p></div>
+    </div>
+    <div class="c-right">
+      <div>
+        <div class="ci-title">Studio Information</div>
+        <div class="ci-row"><span class="ci-lbl">Address</span><span class="ci-v">213 Mansfield Rd<br>Nottingham, NG1 3FS</span></div>
+        <div class="ci-row"><span class="ci-lbl">Facebook</span><span class="ci-v"><a href="https://www.facebook.com/societythirteen" target="_blank">facebook.com/societythirteen</a></span></div>
+        <div class="ci-row"><span class="ci-lbl">Booking</span><span class="ci-v">Appointment only — no walk-ins</span></div>
+        <div class="ci-row"><span class="ci-lbl">Parking</span><span class="ci-v">Street parking on Mansfield Rd and nearby</span></div>
+      </div>
+      <div>
+        <div class="ci-title">Opening Hours</div>
+        <div class="hrs">
+          <div class="hr"><span class="hd">Tuesday – Friday</span><span class="ht">12pm – By appointment</span></div>
+          <div class="hr"><span class="hd">Saturday</span><span class="ht">By appointment</span></div>
+          <div class="hr"><span class="hd">Sunday – Monday</span><span class="ht">Closed</span></div>
+        </div>
+        <p style="font-size:12px;color:var(--dim);margin-top:12px;font-style:italic">Hours may vary — contact us to confirm availability.</p>
+      </div>
+      <div>
+        <div class="ci-title">Studio Features</div>
+        <div class="acc-g">
+          <div class="ai2">Appointment Only</div>
+          <div class="ai2">Fully Custom Work</div>
+          <div class="ai2">Aftercare Kit Included</div>
+          <div class="ai2">Cover-ups Welcome</div>
+          <div class="ai2">Memorial Pieces</div>
+          <div class="ai2">Japanese Specialist</div>
+          <div class="ai2">Fine Line Expert</div>
+          <div class="ai2">724 Five-Star Reviews</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Map -->
+<div class="map-bar">
+  <p class="map-addr"><strong>Society Thirteen</strong> · 213 Mansfield Rd, Nottingham NG1 3FS</p>
+  <div class="map-btns">
+    <a href="https://maps.google.com/?q=213+Mansfield+Rd+Nottingham+NG1+3FS" target="_blank" class="mb mb-g">Open in Maps</a>
+    <a href="https://maps.google.com/?q=213+Mansfield+Rd+Nottingham+NG1+3FS" target="_blank" class="mb mb-o">Directions</a>
+  </div>
+</div>
+<div class="map-frame">
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2404.2!2d-1.1487!3d52.9611!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4879c1c5a7b7f0b1%3A0x1234567890abcdef!2s213%20Mansfield%20Rd%2C%20Nottingham%20NG1%203FS!5e0!3m2!1sen!2suk!4v1711825200000!5m2!1sen!2suk"
+    loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Society Thirteen location"></iframe>
+</div>
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft">
+    <div class="fl-brand">
+      <span class="fl-logo">Society<span>XIII</span></span>
+      <p>Nottingham's most reviewed tattoo studio. Custom work, fine line, Japanese and cover-ups at 213 Mansfield Rd.</p>
+      <div class="fl-social">
+        <a href="https://www.facebook.com/societythirteen" target="_blank" class="fls">f</a>
+        <a href="https://maps.google.com/?q=213+Mansfield+Rd+Nottingham" target="_blank" class="fls">📍</a>
+      </div>
+    </div>
+    <div class="fc">
+      <h4>Studio</h4>
+      <ul class="fl">
+        <li><a href="#about">About</a></li>
+        <li><a href="#artists">Our Artists</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h4>Information</h4>
+      <ul class="fl">
+        <li><a href="#aftercare">Aftercare Guide</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Book Appointment</a></li>
+        <li><a href="https://maps.google.com/?q=213+Mansfield+Rd+Nottingham" target="_blank">Find Us</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h4>Hours</h4>
+      <div class="fhrs">
+        <div class="fhr"><span class="fhd">Tue–Fri</span><span class="fht">From 12pm</span></div>
+        <div class="fhr"><span class="fhd">Saturday</span><span class="fht">By Appt.</span></div>
+        <div class="fhr"><span class="fhd">Sun–Mon</span><span class="fht">Closed</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="ft-bot">
+    <p>© 2025 Society Thirteen · 213 Mansfield Rd, Nottingham NG1 3FS</p>
+    <div class="ft-tags">
+      <span class="ftag">★ 5.0 · 724 Reviews</span>
+      <span class="ftag">Appointment Only</span>
+      <span class="ftag">Nottingham's Most Reviewed</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => nav.classList.toggle('stuck', scrollY > 60));
+
+const ro = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('vis'); });
+}, { threshold: 0.08 });
+document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
+
+function faqT(btn) {
+  const item = btn.closest('.fi');
+  const was = item.classList.contains('open');
+  document.querySelectorAll('.fi.open').forEach(i => i.classList.remove('open'));
+  if(!was) item.classList.add('open');
+}
+
+document.getElementById('enqF').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  const btn = this.querySelector('.f-btn');
+  btn.textContent = 'Sending…'; btn.disabled = true;
+  try {
+    const r = await fetch(this.action, { method:'POST', body:new FormData(this), headers:{ Accept:'application/json' } });
+    if(r.ok) { this.style.display='none'; document.getElementById('fOk').style.display='block'; }
+    else { btn.textContent = 'Failed — please contact us on Facebook.'; btn.disabled = false; }
+  } catch { btn.textContent = 'Error — please contact us on Facebook.'; btn.disabled = false; }
+});
+</script>
+</body>
+</html>
